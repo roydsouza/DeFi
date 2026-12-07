@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 980" width="960" height="980">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 24px; font-weight: 700; }
+      .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .section-hdr { fill: #58a6ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .card-bg-private { fill: #121d2f; stroke: #1f6feb; stroke-width: 1.5; rx: 8px; }
+      .card-title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-title-priv { fill: #79c0ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-badge { fill: #e3b341; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .card-badge-priv { fill: #56d364; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .text-main { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .text-dim { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .tag { fill: #238636; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .arrow { stroke: #58a6ff; stroke-width: 2; fill: none; stroke-dasharray: 4,4; }
+      .footer-txt { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="960" height="980" class="bg" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">Anatomy of a Shielded Transaction</text>
+  <text x="40" y="74" class="subtitle">The cryptographic envelope: zero-knowledge proofs balance inputs, outputs, and nullifiers</text>
+
+  <!-- Top Container: The Transaction Envelope (Outer vs Inner) -->
+  <!-- Public Outside -->
+  <rect x="40" y="100" width="425" height="470" class="card-bg" />
+  <text x="60" y="130" class="card-title">Public Envelope</text>
+  <text x="320" y="130" class="card-badge">SEEN ON-CHAIN</text>
+  <text x="60" y="155" class="text-dim">Visible to full nodes, miners, and explorers:</text>
+
+  <rect x="60" y="175" width="385" height="65" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="75" y="200" class="card-title">Nullifier Tags (nf)</text>
+  <text x="75" y="224" class="text-main">Unique 256-bit tags spent notes leave behind</text>
+
+  <rect x="60" y="250" width="385" height="65" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="75" y="275" class="card-title">New Note Commitments (cm)</text>
+  <text x="75" y="299" class="text-main">Sinsemilla hashes added to Merkle tree</text>
+
+  <rect x="60" y="325" width="385" height="65" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="75" y="350" class="card-title">Encrypted Ciphertext (ChaCha20)</text>
+  <text x="75" y="374" class="text-main">Encrypted note + 512-byte memo field</text>
+
+  <rect x="60" y="400" width="385" height="65" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="75" y="425" class="card-title">zk-SNARK Halo 2 Proof (π)</text>
+  <text x="75" y="449" class="text-main">Proves validity without revealing secrets</text>
+
+  <rect x="60" y="475" width="385" height="75" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="75" y="500" class="card-title">Binding Signature &amp; Balance Stamp</text>
+  <text x="75" y="524" class="text-main">Pedersen commitments: inputs - outputs = fee</text>
+  <text x="75" y="542" class="text-dim">Zero new ZEC printed; balance verified</text>
+
+  <!-- Private Inside -->
+  <rect x="495" y="100" width="425" height="470" class="card-bg-private" />
+  <text x="515" y="130" class="card-title-priv">Private Interior</text>
+  <text x="735" y="130" class="card-badge-priv">SHIELDED (PRIVATE)</text>
+  <text x="515" y="155" class="text-dim">Revealed only to viewing key holders:</text>
+
+  <rect x="515" y="175" width="385" height="65" fill="#16263d" stroke="#1f6feb" stroke-width="1" rx="6" />
+  <text x="530" y="200" class="card-title-priv">Sender Identity &amp; Key</text>
+  <text x="530" y="224" class="text-main">Spending key (sk) and note position</text>
+
+  <rect x="515" y="250" width="385" height="65" fill="#16263d" stroke="#1f6feb" stroke-width="1" rx="6" />
+  <text x="530" y="275" class="card-title-priv">Payment Amount</text>
+  <text x="530" y="299" class="text-main">Exact value in ZEC (or future ZSAs)</text>
+
+  <rect x="515" y="325" width="385" height="65" fill="#16263d" stroke="#1f6feb" stroke-width="1" rx="6" />
+  <text x="530" y="350" class="card-title-priv">Recipient Address</text>
+  <text x="530" y="374" class="text-main">Diversified transmission key (pk_d)</text>
+
+  <rect x="515" y="400" width="385" height="65" fill="#16263d" stroke="#1f6feb" stroke-width="1" rx="6" />
+  <text x="530" y="425" class="card-title-priv">Encrypted Memo Payload</text>
+  <text x="530" y="449" class="text-main">512 bytes for invoices, messages, or tags</text>
+
+  <rect x="515" y="475" width="385" height="75" fill="#16263d" stroke="#1f6feb" stroke-width="1" rx="6" />
+  <text x="530" y="500" class="card-title-priv">Selective Disclosure</text>
+  <text x="530" y="524" class="text-main">Outgoing / Incoming Viewing Keys (FVK / IVK)</text>
+  <text x="530" y="542" class="text-dim">Allows selective audit without spend power</text>
+
+  <!-- Middle Section: Three Protocol Ledgers / Structures -->
+  <text x="40" y="605" class="section-hdr">Protocol Ledger Verification Flow</text>
+
+  <!-- Box 1: Nullifier Set -->
+  <rect x="40" y="625" width="280" height="150" class="card-bg" />
+  <text x="55" y="655" class="card-title">1. Nullifier Set</text>
+  <text x="55" y="682" class="text-main">Global ledger of spent tags.</text>
+  <text x="55" y="704" class="text-main">Verifies nf has not been seen.</text>
+  <text x="55" y="726" class="text-dim">Prevents double spends without</text>
+  <text x="55" y="746" class="text-dim">revealing which note was spent.</text>
+
+  <!-- Box 2: Note Commitment Tree -->
+  <rect x="340" y="625" width="280" height="150" class="card-bg" />
+  <text x="355" y="655" class="card-title">2. Commitment Tree</text>
+  <text x="355" y="682" class="text-main">Sinsemilla Merkle tree leaves.</text>
+  <text x="355" y="704" class="text-main">Appends new note commitment.</text>
+  <text x="355" y="726" class="text-dim">Halo 2 proves note existence in</text>
+  <text x="355" y="746" class="text-dim">the tree root anonymously.</text>
+
+  <!-- Box 3: Recipient Trial Decryption -->
+  <rect x="640" y="625" width="280" height="150" class="card-bg" />
+  <text x="655" y="655" class="card-title">3. Trial Decryption</text>
+  <text x="655" y="682" class="text-main">Recipient wallet scans outputs.</text>
+  <text x="655" y="704" class="text-main">Diffie-Hellman + ChaCha20 check.</text>
+  <text x="655" y="726" class="text-dim">Identifies notes meant for them.</text>
+  <text x="655" y="746" class="text-dim">Tachyon targets instant sync.</text>
+
+  <!-- Bottom Panel: Mathematical Security Invariant -->
+  <rect x="40" y="800" width="880" height="110" class="card-bg" />
+  <text x="60" y="830" class="card-title">The Soundness &amp; Zero-Knowledge Invariant</text>
+  <text x="60" y="856" class="text-main">Soundness: A counterfeit proof cannot be computed unless discrete-log assumptions fail.</text>
+  <text x="60" y="878" class="text-main">Zero-Knowledge: The proof π leaks 0 bits regarding sender, recipient, or balance amounts.</text>
+  <text x="60" y="898" class="text-dim">Formally verified circuits (Ironwood NU6.3) guarantee circuit constraints match specifications exactly.</text>
+
+  <!-- Footer -->
+  <text x="40" y="945" class="footer-txt">As of 9 Oct 2026 · sources in chapter</text>
+  <text x="670" y="945" class="footer-txt">DeFi Sovereign Vault · Ecosystems</text>
+</svg>

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 920" width="960" height="920" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">RWA Shipping Lanes: Nautical Trade Chart</title>
+  <desc id="desc">Antique nautical shipping chart mapping distributed RWA value across public chain ports, cross-chain multi-network shipping lanes, and the walled harbor of Canton repo.</desc>
+  <defs>
+    <linearGradient id="chart-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="50%" stop-color="#091326"/>
+      <stop offset="100%" stop-color="#050711"/>
+    </linearGradient>
+
+    <linearGradient id="port-eth" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f2356"/>
+    </linearGradient>
+
+    <linearGradient id="canton-box" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#31102b"/>
+      <stop offset="100%" stop-color="#190616"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .port-name { font-size: 16px; font-weight: 800; fill: #ffffff; }
+      .port-stat { font-size: 14px; font-weight: 800; fill: #38bdf8; text-anchor: end; }
+      .port-desc { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+      
+      .lane-title { font-size: 15px; font-weight: 800; fill: #fbbf24; }
+      .lane-desc { font-size: 14px; font-weight: 500; fill: #f8fafc; }
+    </style>
+  </defs>
+
+  <rect width="960" height="920" fill="url(#chart-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="920" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="918" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans hdr-title" x="0" y="24">RWA SHIPPING LANES · NAUTICAL TRADE CHART</text>
+    <text class="font-sans hdr-sub" x="0" y="46">Global trade routes for distributed tokenised assets across public ports (RWA.xyz, 9 Oct 2026).</text>
+  </g>
+
+  <!-- GREAT HARBOUR: ETHEREUM -->
+  <g transform="translate(24, 76)" filter="url(#shadow)">
+    <rect width="912" height="126" rx="8" fill="url(#port-eth)" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="126" rx="3" fill="#60a5fa"/>
+    <text class="font-mono port-name" x="18" y="26">⚓ PORT 1 · ETHEREUM (THE GREAT IMPERIAL HARBOUR)</text>
+    <text class="font-mono port-stat" x="894" y="26">$16.9B (43.2% Global Share) · 2,848 Assets</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#1d4ed8" stroke-width="1"/>
+    
+    <text class="font-sans port-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="700">Flagship Cargo:</tspan> US Treasuries, gold, institutional credit, DTCC settlement.</text>
+    <text class="font-sans port-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="700">Why It Dominates:</tspan> Deepest DeFi collateral liquidity, highest institutional audit trust, 24/7 repo rails.</text>
+    <text class="font-sans port-desc" x="18" y="98">• <tspan fill="#93c5fd">Key Anchor Tenants:</tspan> BlackRock (BUIDL), Franklin Templeton, JPMorgan (JLTXX), Securitize, Ondo.</text>
+  </g>
+
+  <!-- OTHER PUBLIC PORTS -->
+  <!-- BNB Chain -->
+  <g transform="translate(24, 214)" filter="url(#shadow)">
+    <rect width="440" height="114" rx="8" fill="#131e36" stroke="#eab308" stroke-width="1.2"/>
+    <text class="font-mono port-name" x="16" y="24" fill="#facc15">PORT 2 · BNB CHAIN</text>
+    <text class="font-mono port-stat" x="424" y="24">$5.8B (14.9%)</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#854d0e" stroke-width="1"/>
+    <text class="font-sans port-desc" x="16" y="56">• 2,719 tokenised assets.</text>
+    <text class="font-sans port-desc" x="16" y="76">• Global hub for tokenised stocks.</text>
+    <text class="font-sans port-desc" x="16" y="96">• Binance ecosystem distribution.</text>
+  </g>
+
+  <!-- Solana -->
+  <g transform="translate(496, 214)" filter="url(#shadow)">
+    <rect width="440" height="114" rx="8" fill="#0f2b2c" stroke="#14f195" stroke-width="1.2"/>
+    <text class="font-mono port-name" x="16" y="24" fill="#14f195">PORT 3 · SOLANA</text>
+    <text class="font-mono port-stat" x="424" y="24">$4.4B (11.2%)</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#0f766e" stroke-width="1"/>
+    <text class="font-sans port-desc" x="16" y="56">• 1,833 tokenised assets.</text>
+    <text class="font-sans port-desc" x="16" y="76">• Credit leader: Huma &amp; OnRe ($1.4B).</text>
+    <text class="font-sans port-desc" x="16" y="96">• JPMorgan DvP settlement &amp; BUIDL.</text>
+  </g>
+
+  <!-- Stellar -->
+  <g transform="translate(24, 340)" filter="url(#shadow)">
+    <rect width="440" height="114" rx="8" fill="#132338" stroke="#0284c7" stroke-width="1.2"/>
+    <text class="font-mono port-name" x="16" y="24" fill="#38bdf8">PORT 4 · STELLAR</text>
+    <text class="font-mono port-stat" x="424" y="24">$3.6B (9.2%)</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#075985" stroke-width="1"/>
+    <text class="font-sans port-desc" x="16" y="56">• 59 assets (huge average size).</text>
+    <text class="font-sans port-desc" x="16" y="76">• Franklin Templeton's historic base.</text>
+    <text class="font-sans port-desc" x="16" y="96">• BENJI foundation since 2021.</text>
+  </g>
+
+  <!-- Avalanche & Liquid -->
+  <g transform="translate(496, 340)" filter="url(#shadow)">
+    <rect width="440" height="114" rx="8" fill="#241424" stroke="#f43f5e" stroke-width="1.2"/>
+    <text class="font-mono port-name" x="16" y="24" fill="#fb7185">AVALANCHE &amp; LIQUID</text>
+    <text class="font-mono port-stat" x="424" y="24">$3.25B (8.4%)</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#881337" stroke-width="1"/>
+    <text class="font-sans port-desc" x="16" y="56">• Avalanche: $1.7B (803 assets).</text>
+    <text class="font-sans port-desc" x="16" y="76">• Liquid (Bitcoin sidechain): $1.55B.</text>
+    <text class="font-sans port-desc" x="16" y="96">• Blockstream mining notes (STOKR).</text>
+  </g>
+
+  <!-- Multi-Chain Shipping Lanes -->
+  <g transform="translate(24, 466)" filter="url(#shadow)">
+    <rect width="912" height="144" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="144" rx="3" fill="#818cf8"/>
+    <text class="font-mono lane-title" x="18" y="26">🚢 MULTI-CHAIN FLEET SHIPPING LANES</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#4338ca" stroke-width="1"/>
+    
+    <text class="font-sans lane-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="700">Lane 1 · Ondo USDY (13 Ports):</tspan> Ethereum, Solana, Stellar, Sui, Aptos, Tempo, Arbitrum, Mantle…</text>
+    <text class="font-sans lane-desc" x="18" y="80">• <tspan fill="#ffffff" font-weight="700">Lane 2 · BlackRock BUIDL (9 Ports):</tspan> Ethereum, Solana, BNB, Arbitrum, Optimism, Polygon, Avalanche, Aptos, Tempo.</text>
+    <text class="font-sans lane-desc" x="18" y="102">• <tspan fill="#ffffff" font-weight="700">Lane 3 · WisdomTree WTGXX (8 Ports):</tspan> Multi-chain treasury liquidity across major EVM &amp; SVM networks.</text>
+    <text class="font-sans lane-desc" x="18" y="124">• <tspan fill="#ffffff" font-weight="700">Lane 4 · Arbitrum One (Stock Port):</tspan> 5,382 tokenised stock assets; Robinhood European rail.</text>
+  </g>
+
+  <!-- WALLED HARBOR: CANTON -->
+  <g transform="translate(24, 622)" filter="url(#shadow)">
+    <rect width="912" height="160" rx="8" fill="url(#canton-box)" stroke="#f43f5e" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="160" rx="3" fill="#f43f5e"/>
+    
+    <path d="M 850 130 L 865 60 L 875 60 L 890 130 Z" fill="#334155" stroke="#f43f5e" stroke-width="1.5"/>
+    <circle cx="870" cy="55" r="8" fill="#fbbf24"/>
+    <line x1="870" y1="55" x2="810" y2="40" stroke="#fde047" stroke-width="2" opacity="0.6"/>
+    <line x1="870" y1="55" x2="810" y2="70" stroke="#fde047" stroke-width="2" opacity="0.6"/>
+
+    <text class="font-mono" x="18" y="28" font-size="16px" font-weight="800" fill="#f43f5e">🏰 THE WALLED HARBOUR · CANTON NETWORK ($309B REPO)</text>
+    <text class="font-sans" x="18" y="50" font-size="14px" font-weight="700" fill="#fecdd3">Broadridge Distributed Ledger Repo (DLR) · Invisible to Public DeFi</text>
+    <line x1="18" y1="60" x2="800" y2="60" stroke="#881337" stroke-width="1"/>
+    
+    <text class="font-sans port-desc" x="18" y="82">• <tspan fill="#ffffff" font-weight="700">Submerged Monolith:</tspan> Intraday bank repurchase agreements settling privately between G-SIBs.</text>
+    <text class="font-sans port-desc" x="18" y="104">• <tspan fill="#ffffff" font-weight="700">No Public Lanes:</tspan> Walled-off ledger with no public wallets, no DEX pools, and zero permissionless access.</text>
+    <text class="font-sans port-desc" x="18" y="126">• <tspan fill="#ffffff" font-weight="700">Provenance Network:</tspan> Holds $23.7B of Figure home-equity loans (HELOCs) in parallel private waters.</text>
+    <text class="font-sans port-desc" x="18" y="146">• <tspan fill="#fda4af">The Great Contest:</tspan> Wall Street's private road vs. public chains with permissioned tokens.</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 888)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

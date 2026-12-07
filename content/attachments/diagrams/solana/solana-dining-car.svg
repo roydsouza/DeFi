@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1020" width="960" height="1020" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">The Dining Car: The Solana DeFi Web</title>
+  <desc id="desc">Network diagram of the high-velocity Solana DeFi ecosystem centered on Jupiter super-app with spokes to DEXs, lending markets, liquid staking tokens, Pyth oracles, and stablecoins.</desc>
+  <defs>
+    <linearGradient id="dining-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060914"/>
+      <stop offset="50%" stop-color="#0c1228"/>
+      <stop offset="100%" stop-color="#070a16"/>
+    </linearGradient>
+
+    <linearGradient id="hub-jup" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14f195"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#9945ff"/>
+    </linearGradient>
+
+    <linearGradient id="node-dex" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="node-lend" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#052e16"/>
+    </linearGradient>
+
+    <linearGradient id="node-lst" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e7490"/>
+      <stop offset="100%" stop-color="#164e63"/>
+    </linearGradient>
+
+    <linearGradient id="node-stables" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#713f12"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+
+    <linearGradient id="node-oracle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+
+    <linearGradient id="hot-seat" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .jup-title { font-size: 18px; font-weight: 800; fill: #090d16; letter-spacing: 0.05em; }
+      .jup-sub { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      
+      .badge-text { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+      .node-name { font-size: 15px; font-weight: 700; fill: #ffffff; }
+      .node-val { font-size: 14px; font-weight: 700; fill: #38bdf8; text-anchor: end; }
+      .node-desc { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+      
+      .hot-label { font-size: 14px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="960" height="1020" fill="url(#dining-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#14f195" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="1020" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="1018" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HEADER -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans hdr-title" x="0" y="24">THE DINING CAR · THE SOLANA DEFI WEB</text>
+    <text class="font-sans hdr-sub" x="0" y="46">High-velocity liquidity mesh centered on Jupiter (Solana DeFi TVL: $6.2B, 9 Oct 2026).</text>
+  </g>
+
+  <!-- Hot Account Callout Banner -->
+  <g transform="translate(24, 76)" filter="url(#shadow)">
+    <rect width="912" height="42" rx="6" fill="url(#hot-seat)" stroke="#f43f5e" stroke-width="1"/>
+    <text class="font-mono hot-label" x="16" y="26">🔥 HOT ACCOUNTS &amp; LOCAL FEE MARKETS</text>
+    <text class="font-sans" x="330" y="26" font-size="14px" font-weight="600" fill="#ffffff">Contested state queues up; other tracks stay cheap.</text>
+  </g>
+
+  <!-- ================= CENTRAL HUB: JUPITER SUPER-APP ================= -->
+  <g transform="translate(240, 134)" filter="url(#shadow)">
+    <rect width="480" height="96" rx="10" fill="url(#hub-jup)" stroke="#ffffff" stroke-width="1.5"/>
+    <text class="font-mono jup-title" x="240" y="32" text-anchor="middle">⚡ JUPITER SUPER-APP</text>
+    <text class="font-sans jup-sub" x="240" y="54" text-anchor="middle">Swap Aggregator · Perps ($0.8B) · Jup Lend ($1.1B) · JupSOL</text>
+    <text class="font-sans" x="240" y="74" font-size="14px" font-weight="600" fill="#090d16" text-anchor="middle">The main swap router, plus perps and lending</text>
+  </g>
+
+  <!-- Connective Spokes -->
+  <path d="M 290 230 L 150 270" stroke="#14f195" stroke-width="2"/>
+  <polygon points="145,272 154,265 155,275" fill="#14f195"/>
+
+  <path d="M 670 230 L 810 270" stroke="#06b6d4" stroke-width="2"/>
+  <polygon points="815,272 805,275 806,265" fill="#06b6d4"/>
+
+  <!-- ================= SPOKE 1: DEXS (LEFT UPPER) ================= -->
+  <g transform="translate(24, 260)" filter="url(#shadow)">
+    <rect width="440" height="216" rx="8" fill="url(#node-dex)" stroke="#3b82f6" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="216" rx="3" fill="#60a5fa"/>
+    
+    <text class="font-mono badge-text" x="16" y="24" fill="#60a5fa">EXCHANGES &amp; ORDER BOOKS</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans node-name" x="16" y="56">Raydium (AMM)</text>
+    <text class="font-sans node-val" x="424" y="56">$1.2B TVL</text>
+    <text class="font-sans node-desc" x="16" y="74">Primary pool graduation venue for launchpads.</text>
+
+    <text class="font-sans node-name" x="16" y="102">PumpSwap &amp; Orca</text>
+    <text class="font-sans node-val" x="424" y="102">$0.7B TVL</text>
+    <text class="font-sans node-desc" x="16" y="120">pump.fun internal AMM + Whirlpools conc-liq.</text>
+
+    <text class="font-sans node-name" x="16" y="148">Meteora DLMM</text>
+    <text class="font-sans node-val" x="424" y="148">$0.2B TVL</text>
+    <text class="font-sans node-desc" x="16" y="166">Dynamic fees in discrete volatility bins.</text>
+
+    <text class="font-sans node-name" x="16" y="192">Phoenix &amp; OpenBook</text>
+    <text class="font-sans node-desc" x="16" y="208">High-speed on-chain limit order books.</text>
+  </g>
+
+  <!-- ================= SPOKE 2: LENDING & CREDIT (RIGHT UPPER) ================= -->
+  <g transform="translate(496, 260)" filter="url(#shadow)">
+    <rect width="440" height="216" rx="8" fill="url(#node-lend)" stroke="#22c55e" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="216" rx="3" fill="#4ade80"/>
+    
+    <text class="font-mono badge-text" x="16" y="24" fill="#4ade80">LENDING MARKETS &amp; VAULTS</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#14532d" stroke-width="1"/>
+    
+    <text class="font-sans node-name" x="16" y="56">Kamino Lend</text>
+    <text class="font-sans node-val" x="424" y="56">$1.3B TVL</text>
+    <text class="font-sans node-desc" x="16" y="74">Largest credit venue with automated curated vaults.</text>
+
+    <text class="font-sans node-name" x="16" y="102">Jupiter Lend</text>
+    <text class="font-sans node-val" x="424" y="102">$1.1B TVL</text>
+    <text class="font-sans node-desc" x="16" y="120">Built with Fluid team; instant super-app routing.</text>
+
+    <text class="font-sans node-name" x="16" y="148">Curators (Sentora, RockawayX)</text>
+    <text class="font-sans node-val" x="424" y="148">$0.6B</text>
+    <text class="font-sans node-desc" x="16" y="166">Institutional risk management across pools.</text>
+
+    <text class="font-sans node-name" x="16" y="192">Solend / MarginFi Successors</text>
+    <text class="font-sans node-desc" x="16" y="208">Isolated pools &amp; risk tiers.</text>
+  </g>
+
+  <!-- ================= SPOKE 3: LIQUID STAKING LSTs (LEFT LOWER) ================= -->
+  <g transform="translate(24, 496)" filter="url(#shadow)">
+    <rect width="440" height="206" rx="8" fill="url(#node-lst)" stroke="#06b6d4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="206" rx="3" fill="#22d3ee"/>
+    
+    <text class="font-mono badge-text" x="16" y="24" fill="#22d3ee">LIQUID STAKING &amp; MEV (LSTs)</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#155e75" stroke-width="1"/>
+    
+    <text class="font-sans node-name" x="16" y="56">Sanctum Validator LSTs</text>
+    <text class="font-sans node-val" x="424" y="56">$1.8B TVL</text>
+    <text class="font-sans node-desc" x="16" y="74">Sanctum Infinity pool ($0.2B) unites validator tokens.</text>
+
+    <text class="font-sans node-name" x="16" y="102">Jito (JitoSOL)</text>
+    <text class="font-sans node-val" x="424" y="102">$1.1B TVL</text>
+    <text class="font-sans node-desc" x="16" y="120">Staking yield augmented with MEV block tips.</text>
+
+    <text class="font-sans node-name" x="16" y="148">Binance Staked SOL &amp; JupSOL</text>
+    <text class="font-sans node-val" x="424" y="148">$1.7B TVL</text>
+    <text class="font-sans node-desc" x="16" y="166">Binance staked SOL ($1.1B) · JupSOL ($0.6B).</text>
+
+    <text class="font-sans node-name" x="16" y="192">Marinade &amp; Treasury LSTs</text>
+    <text class="font-sans node-desc" x="16" y="208">Public company treasuries (Forward, DDC).</text>
+  </g>
+
+  <!-- ================= SPOKE 4: STABLECOIN BASKET (RIGHT LOWER) ================= -->
+  <g transform="translate(496, 496)" filter="url(#shadow)">
+    <rect width="440" height="206" rx="8" fill="url(#node-stables)" stroke="#eab308" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="206" rx="3" fill="#facc15"/>
+    
+    <text class="font-mono badge-text" x="16" y="24" fill="#facc15">STABLECOINS &amp; RWAS (~$16B)</text>
+    <line x1="16" y1="34" x2="424" y2="34" stroke="#713f12" stroke-width="1"/>
+    
+    <text class="font-sans node-name" x="16" y="56">USDC (Circle Native CCTP)</text>
+    <text class="font-sans node-val" x="424" y="56">$6.8B</text>
+    <text class="font-sans node-desc" x="16" y="74">Primary quote asset and settlement rail.</text>
+
+    <text class="font-sans node-name" x="16" y="102">USDT (Tether)</text>
+    <text class="font-sans node-val" x="424" y="102">$2.9B</text>
+    <text class="font-sans node-desc" x="16" y="120">Deep global trading pair liquidity.</text>
+
+    <text class="font-sans node-name" x="16" y="148">USD1 &amp; BlackRock BUIDL</text>
+    <text class="font-sans node-val" x="424" y="148">$2.3B</text>
+    <text class="font-sans node-desc" x="16" y="166">WLF USD1 ($1.4B) + BUIDL fund ($0.9B).</text>
+
+    <text class="font-sans node-name" x="16" y="192">PYUSD, USDG, USDe</text>
+    <text class="font-sans node-val" x="424" y="192">$1.8B</text>
+    <text class="font-sans node-desc" x="16" y="208">PayPal ($0.7B), Global Dollar, Ethena basis.</text>
+  </g>
+
+  <!-- ================= SPOKE 5: PYTH ORACLES & BRIDGES (BOTTOM CENTER) ================= -->
+  <g transform="translate(24, 722)" filter="url(#shadow)">
+    <rect width="912" height="114" rx="8" fill="url(#node-oracle)" stroke="#a855f7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="114" rx="3" fill="#c084fc"/>
+    
+    <text class="font-mono badge-text" x="18" y="24" fill="#c084fc">ORACLES, SPEED FEEDS &amp; BRIDGES</text>
+    <line x1="18" y1="34" x2="894" y2="34" stroke="#581c87" stroke-width="1"/>
+    
+    <text class="font-sans node-desc" x="18" y="56">• <tspan fill="#ffffff" font-weight="700">Pyth Network Oracles:</tspan> Born on Solana; publishes pull prices every 400ms to secure lending and perps.</text>
+    <text class="font-sans node-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="700">Circle CCTP Cross-Chain:</tspan> Native burn-and-mint bridge removes wrapped token honeypots.</text>
+    <text class="font-sans node-desc" x="18" y="100">• <tspan fill="#ffffff" font-weight="700">Bridge Infrastructure:</tspan> Wormhole, Chainlink CCIP ($0.25B), deBridge cross-chain intents.</text>
+  </g>
+
+  <!-- Derivative Venues Note -->
+  <g transform="translate(24, 856)" filter="url(#shadow)">
+    <rect width="912" height="88" rx="8" fill="#131e36" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono badge-text" x="18" y="24" fill="#38bdf8">DERIVATIVES &amp; PERPETUALS VENUES</text>
+    <line x1="18" y1="34" x2="894" y2="34" stroke="#1e293b" stroke-width="1"/>
+    <text class="font-sans node-desc" x="18" y="56">• <tspan fill="#ffffff" font-weight="700">Jupiter Perpetuals ($0.8B):</tspan> Pool-based liquidity trading against JLP basket.</text>
+    <text class="font-sans node-desc" x="18" y="76">• <tspan fill="#ffffff" font-weight="700">Drift Protocol:</tspan> Hybrid orderbook and cross-margin AMM trading engine.</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 980)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

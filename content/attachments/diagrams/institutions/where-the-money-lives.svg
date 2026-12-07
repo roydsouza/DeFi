@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 920" width="960" height="920" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Where the Money Lives: On-Chain Territory Map</title>
+  <desc id="desc">Territorial map of institutional on-chain capital across Ethereum (with Base/Arbitrum islands), Solana, and Cardano (Midnight lighthouse), with live market shares.</desc>
+  <defs>
+    <linearGradient id="map-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0a1226"/>
+      <stop offset="100%" stop-color="#060914"/>
+    </linearGradient>
+
+    <linearGradient id="cont-eth" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f2356"/>
+    </linearGradient>
+
+    <linearGradient id="island-base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#03486e"/>
+    </linearGradient>
+
+    <linearGradient id="island-arb" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+
+    <linearGradient id="cont-sol" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#042f2e"/>
+    </linearGradient>
+
+    <linearGradient id="island-ada" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+
+    <linearGradient id="legend-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .cont-name { font-size: 17px; font-weight: 800; letter-spacing: 0.05em; }
+      .cont-share { font-size: 14px; font-weight: 800; text-anchor: end; }
+      .city-title { font-size: 14px; font-weight: 700; fill: #ffffff; }
+      .city-desc { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+      
+      .legend-title { font-size: 15px; font-weight: 800; fill: #ffffff; }
+      .legend-item { font-size: 14px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="960" height="920" fill="url(#map-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="920" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="918" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HEADER -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans hdr-title" x="0" y="24">WHERE THE MONEY LIVES · ON-CHAIN TERRITORY MAP</text>
+    <text class="font-sans hdr-sub" x="0" y="46">Territorial scale of institutional capital across public settlement layers (RWA.xyz &amp; DefiLlama, 9 Oct 2026).</text>
+  </g>
+
+  <!-- ================= CONTINENT 1: ETHEREUM ================= -->
+  <g transform="translate(24, 76)" filter="url(#shadow)">
+    <rect width="912" height="340" rx="10" fill="url(#cont-eth)" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="340" rx="3" fill="#60a5fa"/>
+    
+    <text class="font-mono cont-name" x="18" y="28" fill="#60a5fa">CONTINENT OF ETHEREUM (L1 MAINLAND)</text>
+    <text class="font-sans cont-share" x="894" y="28" fill="#93c5fd">43.2% Distributed RWAs ($16.9B) · $51B DeFi TVL</text>
+    <line x1="18" y1="38" x2="894" y2="38" stroke="#1d4ed8" stroke-width="1"/>
+    
+    <!-- L1 Cities -->
+    <g transform="translate(18, 52)">
+      <circle cx="6" cy="8" r="4" fill="#60a5fa"/>
+      <text class="font-sans city-title" x="18" y="12">City of BUIDL &amp; BENJI:</text>
+      <text class="font-sans city-desc" x="185" y="12">BlackRock $2.2B tokenised fund headquarters + Franklin Templeton.</text>
+      
+      <circle cx="6" cy="34" r="4" fill="#60a5fa"/>
+      <text class="font-sans city-title" x="18" y="38">City of JLTXX &amp; Treasuries:</text>
+      <text class="font-sans city-desc" x="220" y="38">JPMorgan Asset Management OnChain Liquidity Fund ($0.84B).</text>
+
+      <circle cx="6" cy="60" r="4" fill="#60a5fa"/>
+      <text class="font-sans city-title" x="18" y="64">City of ETFs &amp; Custody:</text>
+      <text class="font-sans city-desc" x="185" y="64">BlackRock ETHA ($8.7B) + ETHB staking fund; BitMine &amp; SharpLink (4M ETH).</text>
+
+      <circle cx="6" cy="86" r="4" fill="#60a5fa"/>
+      <text class="font-sans city-title" x="18" y="90">City of Gold &amp; Institutional Credit:</text>
+      <text class="font-sans city-desc" x="270" y="90">Tether Gold ($3.0B) + PAXG ($1.8B); Maple institutional credit ($2.8B).</text>
+
+      <circle cx="6" cy="112" r="4" fill="#60a5fa"/>
+      <text class="font-sans city-title" x="18" y="116">City of DTCC &amp; Wall Street:</text>
+      <text class="font-sans city-desc" x="220" y="116">DTCC live securities tokenisation service (October 2026 rollout).</text>
+    </g>
+
+    <!-- Offshore Islands -->
+    <!-- Base Island -->
+    <g transform="translate(18, 190)" filter="url(#shadow)">
+      <rect width="426" height="132" rx="8" fill="url(#island-base)" stroke="#38bdf8" stroke-width="1.2"/>
+      <text class="font-mono" x="14" y="24" font-size="14px" font-weight="800" fill="#ffffff">ISLAND OF BASE (COINBASE)</text>
+      <text class="font-mono" x="410" y="24" font-size="14px" font-weight="700" fill="#e0f2fe" text-anchor="end">$15.5B TVS</text>
+      <line x1="14" y1="34" x2="410" y2="34" stroke="#0284c7" stroke-width="1"/>
+      <text class="font-sans city-title" x="14" y="56">• City of JPMD:</text>
+      <text class="font-sans city-desc" x="14" y="74">JPMorgan institutional dollar deposit token.</text>
+      <text class="font-sans city-title" x="14" y="96">• Morpho Retail Lending:</text>
+      <text class="font-sans city-desc" x="14" y="114">Coinbase retail Bitcoin collateral loans.</text>
+    </g>
+
+    <!-- Arbitrum Island -->
+    <g transform="translate(468, 190)" filter="url(#shadow)">
+      <rect width="426" height="132" rx="8" fill="url(#island-arb)" stroke="#60a5fa" stroke-width="1.2"/>
+      <text class="font-mono" x="14" y="24" font-size="14px" font-weight="800" fill="#ffffff">ISLAND OF ARBITRUM ONE</text>
+      <text class="font-mono" x="410" y="24" font-size="14px" font-weight="700" fill="#dbeafe" text-anchor="end">5,382 Assets</text>
+      <line x1="14" y1="34" x2="410" y2="34" stroke="#1d4ed8" stroke-width="1"/>
+      <text class="font-sans city-title" x="14" y="56">• Capital of Tokenised Equities:</text>
+      <text class="font-sans city-desc" x="14" y="74">World leader in stock asset count on-chain.</text>
+      <text class="font-sans city-title" x="14" y="96">• Robinhood L2 Ecosystem:</text>
+      <text class="font-sans city-desc" x="14" y="114">EU stock tokenisation rail on Arbitrum stack.</text>
+    </g>
+  </g>
+
+  <!-- ================= CONTINENT 2: SOLANA ================= -->
+  <g transform="translate(24, 432)" filter="url(#shadow)">
+    <rect width="912" height="198" rx="10" fill="url(#cont-sol)" stroke="#14f195" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="198" rx="3" fill="#14f195"/>
+    
+    <text class="font-mono cont-name" x="18" y="28" fill="#14f195">CONTINENT OF SOLANA (THE FAST PENINSULA)</text>
+    <text class="font-sans cont-share" x="894" y="28" fill="#a7f3d0">11.2% Distributed RWAs ($4.4B) · $16B Stables</text>
+    <line x1="18" y1="38" x2="894" y2="38" stroke="#0f766e" stroke-width="1"/>
+    
+    <g transform="translate(18, 52)">
+      <circle cx="6" cy="8" r="4" fill="#14f195"/>
+      <text class="font-sans city-title" x="18" y="12">Port of JPMorgan DvP:</text>
+      <text class="font-sans city-desc" x="175" y="12">$50M Galaxy commercial paper settled atomically against USDC.</text>
+      
+      <circle cx="6" cy="34" r="4" fill="#14f195"/>
+      <text class="font-sans city-title" x="18" y="38">City of Payment Giants:</text>
+      <text class="font-sans city-desc" x="185" y="38">Visa USDC merchant settlement + PayPal PYUSD ($0.7B) + USDG.</text>
+
+      <circle cx="6" cy="60" r="4" fill="#14f195"/>
+      <text class="font-sans city-title" x="18" y="64">City of RWA Credit:</text>
+      <text class="font-sans city-desc" x="160" y="64">OnRe ($0.3B) &amp; Huma ($0.3B) payment credit; BlackRock BUIDL ($0.9B).</text>
+
+      <circle cx="6" cy="86" r="4" fill="#14f195"/>
+      <text class="font-sans city-title" x="18" y="90">City of Staking ETFs:</text>
+      <text class="font-sans city-desc" x="170" y="90">Bitwise BSOL launched Oct 2025; Forward Industries treasury SOL.</text>
+
+      <circle cx="6" cy="112" r="4" fill="#14f195"/>
+      <text class="font-sans city-title" x="18" y="116">Token-2022 Compliance:</text>
+      <text class="font-sans city-desc" x="195" y="116">Native transfer hooks, permanent delegates &amp; confidential transfers.</text>
+    </g>
+  </g>
+
+  <!-- ================= CONTINENT 3: CARDANO ================= -->
+  <g transform="translate(24, 646)" filter="url(#shadow)">
+    <rect width="912" height="126" rx="10" fill="url(#island-ada)" stroke="#a855f7" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="126" rx="3" fill="#c084fc"/>
+    
+    <text class="font-mono cont-name" x="18" y="28" fill="#c084fc">ISLE OF CARDANO &amp; MIDNIGHT LIGHTHOUSE</text>
+    <text class="font-sans cont-share" x="894" y="28" fill="#e9d5ff">DeFi TVL: $66 Million · RWA Share: &lt; 0.1%</text>
+    <line x1="18" y1="38" x2="894" y2="38" stroke="#6b21a8" stroke-width="1"/>
+    
+    <g transform="translate(18, 52)">
+      <circle cx="6" cy="8" r="4" fill="#c084fc"/>
+      <text class="font-sans city-title" x="18" y="12">The Midnight Lighthouse:</text>
+      <text class="font-sans city-desc" x="195" y="12">Partner chain rational privacy (ZK proofs with selective compliance disclosure).</text>
+      
+      <circle cx="6" cy="34" r="4" fill="#c084fc"/>
+      <text class="font-sans city-title" x="18" y="38">USDCx &amp; LayerZero Bridges:</text>
+      <text class="font-sans city-desc" x="215" y="38">USDCx, a Circle-backed dollar (2026); LayerZero integrated March 2026.</text>
+
+      <circle cx="6" cy="60" r="4" fill="#c084fc"/>
+      <text class="font-sans city-title" x="18" y="64">Pending Spot ADA ETFs:</text>
+      <text class="font-sans city-desc" x="190" y="64">CME futures seasoned August 2026; SEC decisions pending late Oct 2026.</text>
+    </g>
+  </g>
+
+  <!-- ================= RWA MARKET SHARE LEGEND BAR ================= -->
+  <g transform="translate(24, 788)" filter="url(#shadow)">
+    <rect width="912" height="88" rx="8" fill="url(#legend-grad)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono legend-title" x="18" y="24">DISTRIBUTED RWA GLOBAL MARKET SHARE BY NETWORK (RWA.XYZ, 9 OCT 2026)</text>
+    <line x1="18" y1="34" x2="894" y2="34" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans legend-item" x="18" y="56" fill="#60a5fa">🔵 Ethereum: 43.2% ($16.9B)</text>
+    <text class="font-sans legend-item" x="260" y="56" fill="#facc15">🟡 BNB Chain: 14.9% ($5.8B)</text>
+    <text class="font-sans legend-item" x="500" y="56" fill="#14f195">🟢 Solana: 11.2% ($4.4B)</text>
+    
+    <text class="font-sans legend-item" x="18" y="76" fill="#38bdf8">🌐 Stellar: 9.2% ($3.6B)</text>
+    <text class="font-sans legend-item" x="260" y="76" fill="#f43f5e">🔺 Avalanche: 4.4% ($1.7B)</text>
+    <text class="font-sans legend-item" x="500" y="76" fill="#cbd5e1">⚪ Other (Liquid, Arbitrum, L2s): 17.1%</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 894)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">The Ethereum Stack: Lobby Directory</title>
+  <desc id="desc">Ten-floor lobby directory board illustrating the one-way dependency chain of the Ethereum architecture.</desc>
+  <defs>
+    <!-- Background Canvas -->
+    <linearGradient id="dir-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#080c18"/>
+      <stop offset="50%" stop-color="#0d152a"/>
+      <stop offset="100%" stop-color="#090d19"/>
+    </linearGradient>
+
+    <!-- Header Gradient -->
+    <linearGradient id="dir-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="50%" stop-color="#0f2b48"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <!-- Row Gradients -->
+    <linearGradient id="row-even" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#131c31"/>
+      <stop offset="100%" stop-color="#0e1526"/>
+    </linearGradient>
+
+    <linearGradient id="row-odd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18233c"/>
+      <stop offset="100%" stop-color="#11192e"/>
+    </linearGradient>
+
+    <!-- Shadows -->
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .dir-title { font-size: 19px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .dir-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .row-floor { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+      .row-name { font-size: 14.5px; font-weight: 700; fill: #f8fafc; }
+      .row-tenants { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+      .row-arrow { font-size: 14px; font-weight: 800; fill: #10b981; }
+    </style>
+  </defs>
+
+  <!-- Deep Canvas -->
+  <rect width="960" height="620" fill="url(#dir-bg)" rx="12"/>
+
+  <!-- Blueprint Mesh -->
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="620" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <!-- Border -->
+  <rect x="1" y="1" width="958" height="618" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- ================= LOBBY DIRECTORY HEADER ================= -->
+  <g transform="translate(24, 20)" filter="url(#shadow)">
+    <rect width="912" height="60" rx="8" fill="url(#dir-hdr)" stroke="#10b981" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="60" rx="3" fill="#10b981"/>
+    <text class="font-sans dir-title" x="18" y="28">BUILDING DIRECTORY · TEN-FLOOR VERTICAL DEPENDENCY CHAIN</text>
+    <text class="font-sans dir-sub" x="18" y="48">One-way rule: Every floor depends on all floors below it. Nothing depends on anything above.</text>
+  </g>
+
+  <!-- ================= DIRECTORY ROWS (BOTTOM TO TOP = 0 to 9) ================= -->
+
+  <!-- Row: Floor 9 -->
+  <g transform="translate(24, 90)">
+    <rect width="912" height="42" rx="6" fill="url(#row-odd)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#cbd5e1">FLOOR 9</text>
+    <text class="font-sans row-name" x="96" y="26">GOVERNANCE &amp; INSTITUTIONS</text>
+    <text class="font-sans row-tenants" x="350" y="26">BlackRock BUIDL · Franklin BENJI · DAOs · Timelocks</text>
+  </g>
+
+  <!-- Row: Floor 8 -->
+  <g transform="translate(24, 138)">
+    <rect width="912" height="42" rx="6" fill="url(#row-even)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#c084fc">FLOOR 8</text>
+    <text class="font-sans row-name" x="96" y="26">COMPOSED PROTOCOLS</text>
+    <text class="font-sans row-tenants" x="350" y="26">Risk Curators (Gauntlet) · Pendle PT/YT · CoW Swap Intents</text>
+  </g>
+
+  <!-- Row: Floor 7 -->
+  <g transform="translate(24, 186)">
+    <rect width="912" height="42" rx="6" fill="url(#row-odd)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#4ade80">FLOOR 7</text>
+    <text class="font-sans row-name" x="96" y="26">MONEY LEGOS (PRIMITIVES)</text>
+    <text class="font-sans row-tenants" x="350" y="26">Stablecoins ($145B) · Aave ($14.5B) · Uniswap · Lido ($24.1B)</text>
+  </g>
+
+  <!-- Row: Floor 6 -->
+  <g transform="translate(24, 234)">
+    <rect width="912" height="42" rx="6" fill="url(#row-even)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#facc15">FLOOR 6</text>
+    <text class="font-sans row-name" x="96" y="26">TOKEN STANDARDS</text>
+    <text class="font-sans row-tenants" x="350" y="26">ERC-20 · ERC-721 · ERC-4626 (Vaults) · ERC-7540 (Async)</text>
+  </g>
+
+  <!-- Row: Floor 5 -->
+  <g transform="translate(24, 282)">
+    <rect width="912" height="42" rx="6" fill="url(#row-odd)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#22d3ee">FLOOR 5</text>
+    <text class="font-sans row-name" x="96" y="26">ACCOUNTS &amp; WALLETS</text>
+    <text class="font-sans row-tenants" x="350" y="26">EOAs · Smart Accounts (ERC-4337) · 7702 Delegation · P-256</text>
+  </g>
+
+  <!-- Row: Floor 4 -->
+  <g transform="translate(24, 330)">
+    <rect width="912" height="42" rx="6" fill="url(#row-even)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#60a5fa">FLOOR 4</text>
+    <text class="font-sans row-name" x="96" y="26">ROLLUPS</text>
+    <text class="font-sans row-tenants" x="350" y="26">Base ($15.5B) · Arbitrum ($11.0B) · OP Mainnet · ZK Rollups</text>
+  </g>
+
+  <!-- Row: Floor 3 -->
+  <g transform="translate(24, 378)">
+    <rect width="912" height="42" rx="6" fill="url(#row-odd)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#38bdf8">FLOOR 3</text>
+    <text class="font-sans row-name" x="96" y="26">DATA AVAILABILITY</text>
+    <text class="font-sans row-tenants" x="350" y="26">EIP-4844 Blobs · PeerDAS Sampling · KZG Commitments</text>
+  </g>
+
+  <!-- Row: Floor 2 -->
+  <g transform="translate(24, 426)">
+    <rect width="912" height="42" rx="6" fill="url(#row-even)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#fbbf24">FLOOR 2</text>
+    <text class="font-sans row-name" x="96" y="26">EXECUTION (THE EVM)</text>
+    <text class="font-sans row-tenants" x="350" y="26">Merkle-Patricia State · 60M Gas Limit · EIP-1559 Base Burn</text>
+  </g>
+
+  <!-- Row: Floor 1 -->
+  <g transform="translate(24, 474)">
+    <rect width="912" height="42" rx="6" fill="url(#row-odd)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#34d399">FLOOR 1</text>
+    <text class="font-sans row-name" x="96" y="26">CONSENSUS (GASPER)</text>
+    <text class="font-sans row-tenants" x="350" y="26">863,000 Validators · 43.7M ETH Staked · Casper FFG ~13m</text>
+  </g>
+
+  <!-- Row: Floor 0 -->
+  <g transform="translate(24, 522)">
+    <rect width="912" height="42" rx="6" fill="url(#row-even)" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono row-floor" x="16" y="26" fill="#94a3b8">FLOOR 0</text>
+    <text class="font-sans row-name" x="96" y="26">THE NETWORK (P2P)</text>
+    <text class="font-sans row-tenants" x="350" y="26">discv5 DHT · gossipsub grapevine · Client Quorum (EL + CL)</text>
+  </g>
+
+  <!-- Footer Tag -->
+  <g transform="translate(24, 582)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

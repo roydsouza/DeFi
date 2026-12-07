@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840" width="960" height="840" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Two Buildings, One Directory: Ethereum vs Solana</title>
+  <desc id="desc">Side-by-side comparative architecture directory board mapping Ethereum's ten modular skyscraper floors to Solana's ten monolithic bullet train floors.</desc>
+  <defs>
+    <linearGradient id="dir-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0c1428"/>
+      <stop offset="100%" stop-color="#060914"/>
+    </linearGradient>
+
+    <linearGradient id="dir-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#0f2b48"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+
+    <linearGradient id="card-eth" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141c30"/>
+      <stop offset="100%" stop-color="#0d1422"/>
+    </linearGradient>
+
+    <linearGradient id="card-sol" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10252b"/>
+      <stop offset="100%" stop-color="#0c1a24"/>
+    </linearGradient>
+
+    <linearGradient id="bridge-pill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a1b4e"/>
+      <stop offset="100%" stop-color="#143e3f"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .col-header-eth { font-size: 15px; font-weight: 800; fill: #60a5fa; letter-spacing: 0.05em; }
+      .col-header-sol { font-size: 15px; font-weight: 800; fill: #14f195; letter-spacing: 0.05em; text-anchor: end; }
+      
+      .row-fl { font-size: 14px; font-weight: 800; fill: #94a3b8; }
+      .eth-text { font-size: 14px; font-weight: 600; fill: #f8fafc; }
+      .sol-text { font-size: 14px; font-weight: 600; fill: #f8fafc; text-anchor: end; }
+      
+      .diff-text { font-size: 14px; font-weight: 700; fill: #fbbf24; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="960" height="840" fill="url(#dir-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="840" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="838" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HEADER -->
+  <g transform="translate(24, 20)" filter="url(#shadow)">
+    <rect width="912" height="66" rx="8" fill="url(#dir-hdr)" stroke="#38bdf8" stroke-width="1.2"/>
+    <text class="font-sans hdr-title" x="18" y="28">TWO BUILDINGS, ONE DIRECTORY · TAXONOMY COMPARISON</text>
+    <text class="font-sans hdr-sub" x="18" y="50">Comparing Ethereum modular layers side-by-side with Solana monolithic carriages.</text>
+  </g>
+
+  <!-- Column Labels -->
+  <g transform="translate(24, 102)">
+    <text class="font-mono col-header-eth" x="6" y="14">🏢 ETHEREUM (MODULAR TOWER)</text>
+    <text class="font-mono" x="456" y="14" font-size="14px" font-weight="800" fill="#cbd5e1" text-anchor="middle">HOW THEY DIFFER</text>
+    <text class="font-mono col-header-sol" x="906" y="14">🚄 SOLANA (MONOLITHIC TRAIN)</text>
+  </g>
+
+  <!-- Row 9 -->
+  <g transform="translate(24, 128)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F9</text>
+    <text class="font-sans eth-text" x="40" y="24">DAOs &amp; Timelocks</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Institutional allowlists</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">DAOs ↔ SIMD Votes</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F9</text>
+    <text class="font-sans sol-text" x="870" y="24">Validator Shareholder Mtgs</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">First-class carriage</text>
+  </g>
+
+  <!-- Row 8 -->
+  <g transform="translate(24, 194)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F8</text>
+    <text class="font-sans eth-text" x="40" y="24">Risk Curators &amp; Solvers</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Morpho, CoW, Pendle</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">Solvers ↔ Jupiter Super-App</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F8</text>
+    <text class="font-sans sol-text" x="870" y="24">Jupiter, Sanctum &amp; Pumps</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">pump.fun bonding curve</text>
+  </g>
+
+  <!-- Row 7 -->
+  <g transform="translate(24, 260)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F7</text>
+    <text class="font-sans eth-text" x="40" y="24">Deep Capital Vault ($51B)</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Lido, Aave, Stablecoins $145B</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">Bank Vault ↔ Fast DEX</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F7</text>
+    <text class="font-sans sol-text" x="870" y="24">High-Velocity DeFi ($6.2B)</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Raydium, Kamino, Jito, Pyth</text>
+  </g>
+
+  <!-- Row 6 -->
+  <g transform="translate(24, 326)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F6</text>
+    <text class="font-sans eth-text" x="40" y="24">ERC-20, 721, 4626, 7540</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Standard interfaces in code</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">Standards ↔ Extensions</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F6</text>
+    <text class="font-sans sol-text" x="870" y="24">Token-2022 Extensions</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Transfer hooks &amp; delegates</text>
+  </g>
+
+  <!-- Row 5 -->
+  <g transform="translate(24, 392)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F5</text>
+    <text class="font-sans eth-text" x="40" y="24">EOAs &amp; Smart Accounts</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">EIP-7702, ERC-4337</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">EOAs/4337 ↔ PDAs</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F5</text>
+    <text class="font-sans sol-text" x="870" y="24">Program Derived Addresses</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Pre-declared account keys</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(24, 458)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F4</text>
+    <text class="font-sans eth-text" x="40" y="24">L2 Rollups ($48.9B TVS)</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Base, Arbitrum One, OP Stack</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">Rollups ↔ SVM Extensions</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F4</text>
+    <text class="font-sans sol-text" x="870" y="24">Network Extensions (SVM)</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Single undivided L1 state</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(24, 524)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F3</text>
+    <text class="font-sans eth-text" x="40" y="24">EIP-4844 Blobs &amp; PeerDAS</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">18-day ephemeral data space</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">Blobs ↔ ZK Compression</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F3</text>
+    <text class="font-sans sol-text" x="870" y="24">State Rent &amp; ZK Compression</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Light Protocol state trees</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(24, 590)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F2</text>
+    <text class="font-sans eth-text" x="40" y="24">The EVM (Single-Threaded)</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Sequential state transitions</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">EVM ↔ Sealevel</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F2</text>
+    <text class="font-sans sol-text" x="870" y="24">Sealevel Parallel Execution</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Multi-core non-blocking state</text>
+  </g>
+
+  <!-- Row 1 -->
+  <g transform="translate(24, 656)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F1</text>
+    <text class="font-sans eth-text" x="40" y="24">Gasper (~13m Finality)</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">863k validators, 12s slots</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">13 min ↔ ~150 ms</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F1</text>
+    <text class="font-sans sol-text" x="870" y="24">Tower BFT → Alpenglow</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">400ms slots, 150ms target</text>
+  </g>
+
+  <!-- Row 0 -->
+  <g transform="translate(24, 722)">
+    <rect width="320" height="58" rx="6" fill="url(#card-eth)" stroke="#3b82f6" stroke-width="1"/>
+    <text class="font-mono row-fl" x="12" y="24">F0</text>
+    <text class="font-sans eth-text" x="40" y="24">P2P Mesh (discv5 + gossip)</text>
+    <text class="font-sans" x="40" y="44" font-size="14px" fill="#94a3b8">Runs on consumer hardware</text>
+
+    <rect x="340" y="8" width="232" height="42" rx="6" fill="url(#bridge-pill)" stroke="#6366f1" stroke-width="1"/>
+    <text class="font-sans diff-text" x="456" y="34">Home Nodes ↔ Data Centres</text>
+
+    <rect x="592" y="0" width="320" height="58" rx="6" fill="url(#card-sol)" stroke="#14f195" stroke-width="1"/>
+    <text class="font-mono row-fl" x="900" y="24" text-anchor="end">F0</text>
+    <text class="font-sans sol-text" x="870" y="24">Fibre, QUIC, XDP &amp; Turbine</text>
+    <text class="font-sans" x="870" y="44" font-size="14px" fill="#94a3b8" text-anchor="end">Agave + Firedancer (Jump)</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 804)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

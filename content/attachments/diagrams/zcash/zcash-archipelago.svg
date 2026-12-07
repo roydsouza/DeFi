@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 920" width="960" height="920">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 24px; font-weight: 700; }
+      .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .card-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .island-central { fill: #102a3a; stroke: #58a6ff; stroke-width: 2; rx: 12px; }
+      .island-sub { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .island-warning { fill: #261b17; stroke: #d29922; stroke-width: 1.5; rx: 8px; }
+      .card-title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-title-blue { fill: #79c0ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 700; }
+      .card-title-warn { fill: #f0883e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .text-main { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .text-dim { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .badge { fill: #56d364; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .badge-warn { fill: #e3b341; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .footer-txt { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="960" height="920" class="bg" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">The Zcash Archipelago: Ecosystem &amp; Marketplaces</text>
+  <text x="40" y="74" class="subtitle">Shielded core, liquidity routes, institutional docks, and regulatory horizons</text>
+
+  <!-- Central Island: Zcash Sovereign Core -->
+  <rect x="40" y="105" width="880" height="235" class="island-central" />
+  <text x="65" y="138" class="card-title-blue">Central Fortress: Zcash Protocol &amp; Shielded Pools</text>
+  <text x="730" y="138" class="badge">4.9M ZEC SHIELDED</text>
+  
+  <rect x="65" y="155" width="260" height="105" fill="#1c2d42" stroke="#58a6ff" stroke-width="1" rx="6" />
+  <text x="80" y="182" class="card-title">Ironwood Pool (NU6.3)</text>
+  <text x="80" y="206" class="text-main">Formally verified circuits</text>
+  <text x="80" y="228" class="text-dim">New home of shielded ZEC</text>
+  <text x="80" y="248" class="badge">~88% migrated</text>
+
+  <rect x="350" y="155" width="260" height="105" fill="#1c2d42" stroke="#58a6ff" stroke-width="1" rx="6" />
+  <text x="365" y="182" class="card-title">Zebra Full Nodes</text>
+  <text x="365" y="206" class="text-main">Rust-based consensus</text>
+  <text x="365" y="228" class="text-main">zcashd retired July 2026</text>
+  <text x="365" y="248" class="text-dim">Z3 stack: Zaino + Zallet</text>
+
+  <rect x="635" y="155" width="260" height="105" fill="#1c2d42" stroke="#58a6ff" stroke-width="1" rx="6" />
+  <text x="650" y="182" class="card-title">Quantum Roadmap</text>
+  <text x="650" y="206" class="text-main">ZIP 2005 recoverability</text>
+  <text x="650" y="228" class="text-main">ML-KEM note encryption</text>
+  <text x="650" y="248" class="badge">Target 2027 PQ pool</text>
+
+  <text x="65" y="290" class="text-main">Fleet of Wallets: Zodl (flagship by ZODL), Zingo, Ywallet, Edge, and Keystone (air-gapped QR shielded signer)</text>
+  <text x="65" y="315" class="text-dim">Selective Disclosure: Outgoing &amp; Incoming Viewing Keys permit voluntary auditability without giving up spend keys</text>
+
+  <!-- 4 Surrounding Satellite Piers -->
+  <!-- Pier 1: Centralized Exchanges -->
+  <rect x="40" y="360" width="425" height="185" class="island-sub" />
+  <text x="60" y="390" class="card-title">1. The Exchanges Harbor</text>
+  <text x="300" y="390" class="badge-warn">METADATA RISK</text>
+  <text x="60" y="418" class="text-main">Venues: Coinbase, Kraken, Gemini, Binance</text>
+  <text x="60" y="442" class="text-main">Rails: Mostly transparent (t-address) deposits/withdrawals</text>
+  <text x="60" y="468" class="text-dim">Shielded support: Expanding unified address withdrawals</text>
+  <text x="60" y="492" class="text-dim">KYC footprint: Buying &amp; withdrawal links to real identity</text>
+  <text x="60" y="520" class="text-dim">Rule: Auto-shield immediately upon receipt in wallet</text>
+
+  <!-- Pier 2: Cross-Chain Swaps & DEXes -->
+  <rect x="495" y="360" width="425" height="185" class="island-sub" />
+  <text x="515" y="390" class="card-title">2. Intent &amp; Cross-Chain Ferries</text>
+  <text x="755" y="390" class="badge">NON-CUSTODIAL</text>
+  <text x="515" y="418" class="text-main">NEAR Intents: In-wallet private swaps (Zodl native)</text>
+  <text x="515" y="442" class="text-main">Routes: BTC, ETH, SOL, USDC swap directly to shielded ZEC</text>
+  <text x="515" y="468" class="text-dim">Maya Protocol: Decentralized cross-chain AMM &amp; SwapKit</text>
+  <text x="515" y="492" class="text-dim">Caveat: Non-ZEC side leaves public ledger traces</text>
+  <text x="515" y="520" class="text-dim">Wrapped ZEC: Bridged on Solana (lacks native shielding)</text>
+
+  <!-- Pier 3: Institutional Docks -->
+  <rect x="40" y="565" width="425" height="185" class="island-sub" />
+  <text x="60" y="595" class="card-title">3. The Wall Street Dock</text>
+  <text x="290" y="595" class="badge">INSTITUTIONAL</text>
+  <text x="60" y="623" class="text-main">Grayscale Zcash ETF (ZCSH): NYSE Arca, Aug 2026</text>
+  <text x="60" y="647" class="text-main">DCG Investment: ~$100M shares purchased in ZEC</text>
+  <text x="60" y="673" class="text-main">Winklevoss "WINK" Filing: Nasdaq ETF (Oct 2026, 0.25% fee)</text>
+  <text x="60" y="697" class="text-dim">Cypherpunk Technologies: Public treasury holding 323k ZEC</text>
+  <text x="60" y="725" class="text-dim">Market Status: ZEC ~$1,100-$1,300 ($19B cap, top 10)</text>
+
+  <!-- Pier 4: Regulatory Horizon -->
+  <rect x="495" y="565" width="425" height="185" class="island-warning" />
+  <text x="515" y="595" class="card-title-warn">4. Regulatory Storm</text>
+  <text x="795" y="595" class="badge-warn">JULY 2027</text>
+  <text x="515" y="623" class="text-main">EU AMLR (Article 79): Bans regulated EU exchanges &amp; CASPs</text>
+  <text x="515" y="647" class="text-main">from custodying or listing anonymity-enhancing coins.</text>
+  <text x="515" y="673" class="text-dim">Applies to intermediaries, NOT self-custody or individuals.</text>
+  <text x="515" y="697" class="text-dim">Defense: Selective viewing keys prove compliant tax/audit</text>
+  <text x="515" y="725" class="text-dim">bypassing need to ban underlying cryptographic privacy.</text>
+
+  <!-- Bottom Panel: Architectural Takeaway -->
+  <rect x="40" y="770" width="880" height="90" class="card-bg" />
+  <text x="60" y="798" class="card-title">The Archipelago Invariant</text>
+  <text x="60" y="822" class="text-main">Zcash privacy is perfect inside the central fortress. Leaks occur strictly at external piers.</text>
+  <text x="60" y="842" class="text-dim">Combine intent swaps, auto-shielding, and viewing keys to operate seamlessly across the entire archipelago.</text>
+
+  <!-- Footer -->
+  <text x="40" y="890" class="footer-txt">As of 9 Oct 2026 · sources in chapter</text>
+  <text x="670" y="890" class="footer-txt">DeFi Sovereign Vault · Ecosystems</text>
+</svg>

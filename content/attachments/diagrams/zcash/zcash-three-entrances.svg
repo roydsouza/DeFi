@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 900" width="960" height="900">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 24px; font-weight: 700; }
+      .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .card-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .route-card { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .card-title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .text-main { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .text-dim { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .meter-label { fill: #e3b341; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .lock-active { fill: #3fb950; }
+      .lock-inactive { fill: #30363d; }
+      .footer-txt { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="960" height="900" class="bg" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">Three Entrances: On-Ramping into Shielded Zcash</text>
+  <text x="40" y="74" class="subtitle">Comparing privacy meters, attack surfaces, and leaked metadata across primary onboarding routes</text>
+
+  <!-- Route 1: Exchange -> Transparent -> Shield -->
+  <rect x="40" y="105" width="280" height="580" class="route-card" />
+  <text x="55" y="135" class="card-title">Route 1: CEX to t-Address</text>
+  <text x="55" y="158" class="meter-label">PRIVACY SCORE: 2 / 5 LOCKS</text>
+  <!-- Meter Visual: 2 locks active -->
+  <g transform="translate(55, 172)">
+    <circle cx="10" cy="10" r="8" class="lock-active" />
+    <circle cx="35" cy="10" r="8" class="lock-active" />
+    <circle cx="60" cy="10" r="8" class="lock-inactive" />
+    <circle cx="85" cy="10" r="8" class="lock-inactive" />
+    <circle cx="110" cy="10" r="8" class="lock-inactive" />
+  </g>
+
+  <rect x="55" y="205" width="250" height="90" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="70" y="230" class="card-title">How It Works</text>
+  <text x="70" y="253" class="text-main">1. Buy ZEC on KYC exchange.</text>
+  <text x="70" y="273" class="text-main">2. Withdraw to t1-address.</text>
+  <text x="70" y="293" class="text-main">3. Shield into Ironwood pool.</text>
+
+  <rect x="55" y="310" width="250" height="150" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="70" y="335" class="card-title">What Leaks</text>
+  <text x="70" y="358" class="text-main">• Exchange binds KYC to t1.</text>
+  <text x="70" y="380" class="text-main">• Public ledger shows t1</text>
+  <text x="70" y="402" class="text-main">  shielding exact amount.</text>
+  <text x="70" y="424" class="text-dim">• Anyone sees who shields</text>
+  <text x="70" y="444" class="text-dim">  and the exact timestamp.</text>
+
+  <rect x="55" y="475" width="250" height="195" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="70" y="500" class="card-title">Verdict &amp; Advice</text>
+  <text x="70" y="523" class="text-main">Classic but high leakage.</text>
+  <text x="70" y="545" class="text-main">Wallet auto-shielding helps</text>
+  <text x="70" y="567" class="text-main">pool health, but external</text>
+  <text x="70" y="589" class="text-dim">analysts know your total</text>
+  <text x="70" y="609" class="text-dim">shielded balance entry.</text>
+  <text x="70" y="635" class="meter-label">Verdict: Adequate entry</text>
+
+  <!-- Route 2: Exchange -> Unified / Shielded Directly -->
+  <rect x="340" y="105" width="280" height="580" class="route-card" />
+  <text x="355" y="135" class="card-title">Route 2: CEX Direct Shield</text>
+  <text x="355" y="158" class="meter-label">PRIVACY SCORE: 3 / 5 LOCKS</text>
+  <!-- Meter Visual: 3 locks active -->
+  <g transform="translate(355, 172)">
+    <circle cx="10" cy="10" r="8" class="lock-active" />
+    <circle cx="35" cy="10" r="8" class="lock-active" />
+    <circle cx="60" cy="10" r="8" class="lock-active" />
+    <circle cx="85" cy="10" r="8" class="lock-inactive" />
+    <circle cx="110" cy="10" r="8" class="lock-inactive" />
+  </g>
+
+  <rect x="355" y="205" width="250" height="90" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="370" y="230" class="card-title">How It Works</text>
+  <text x="370" y="253" class="text-main">1. Buy ZEC on KYC exchange.</text>
+  <text x="370" y="273" class="text-main">2. Provide unified address.</text>
+  <text x="370" y="293" class="text-main">3. CEX sends to shielded pool.</text>
+
+  <rect x="355" y="310" width="250" height="150" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="370" y="335" class="card-title">What Leaks</text>
+  <text x="370" y="358" class="text-main">• Exchange knows your KYC.</text>
+  <text x="370" y="380" class="text-main">• Exchange knows withdrawal</text>
+  <text x="370" y="402" class="text-main">  amount and time.</text>
+  <text x="370" y="424" class="text-dim">• Zero public on-chain hop.</text>
+  <text x="370" y="444" class="text-dim">• External viewers see nothing.</text>
+
+  <rect x="355" y="475" width="250" height="195" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="370" y="500" class="card-title">Verdict &amp; Advice</text>
+  <text x="370" y="523" class="text-main">Better than Route 1.</text>
+  <text x="370" y="545" class="text-main">Public blockchain analysts</text>
+  <text x="370" y="567" class="text-main">cannot trace funds, but the</text>
+  <text x="370" y="589" class="text-dim">custodian retains a direct</text>
+  <text x="370" y="609" class="text-dim">record of your withdrawal.</text>
+  <text x="370" y="635" class="meter-label">Verdict: Good compromise</text>
+
+  <!-- Route 3: Cross-Chain Intent Swap -->
+  <rect x="640" y="105" width="280" height="580" class="route-card" />
+  <text x="655" y="135" class="card-title">Route 3: Intent Cross-Swap</text>
+  <text x="655" y="158" class="meter-label">PRIVACY SCORE: 4 / 5 LOCKS</text>
+  <!-- Meter Visual: 4 locks active -->
+  <g transform="translate(655, 172)">
+    <circle cx="10" cy="10" r="8" class="lock-active" />
+    <circle cx="35" cy="10" r="8" class="lock-active" />
+    <circle cx="60" cy="10" r="8" class="lock-active" />
+    <circle cx="85" cy="10" r="8" class="lock-active" />
+    <circle cx="110" cy="10" r="8" class="lock-inactive" />
+  </g>
+
+  <rect x="655" y="205" width="250" height="90" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="670" y="230" class="card-title">How It Works</text>
+  <text x="670" y="253" class="text-main">1. Send BTC/ETH/SOL/USDC.</text>
+  <text x="670" y="273" class="text-main">2. NEAR Intents / Maya routes.</text>
+  <text x="670" y="293" class="text-main">3. Receive shielded ZEC.</text>
+
+  <rect x="655" y="310" width="250" height="150" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="670" y="335" class="card-title">What Leaks</text>
+  <text x="670" y="358" class="text-main">• No CEX account or KYC.</text>
+  <text x="670" y="380" class="text-main">• But: Source chain TX</text>
+  <text x="670" y="402" class="text-main">  (e.g. BTC/ETH) is public.</text>
+  <text x="670" y="424" class="text-dim">• Market makers see input</text>
+  <text x="670" y="444" class="text-dim">  amount, time, and source.</text>
+
+  <rect x="655" y="475" width="250" height="195" fill="#21262d" stroke="#30363d" stroke-width="1" rx="6" />
+  <text x="670" y="500" class="card-title">Verdict &amp; Advice</text>
+  <text x="670" y="523" class="text-main">Highest retail privacy.</text>
+  <text x="670" y="545" class="text-main">Delivers shielded ZEC with</text>
+  <text x="670" y="567" class="text-main">no account creation.</text>
+  <text x="670" y="589" class="text-dim">Be mindful of metadata</text>
+  <text x="670" y="609" class="text-dim">on your original source chain.</text>
+  <text x="670" y="635" class="meter-label">Verdict: Recommended</text>
+
+  <!-- Bottom Panel: 5-Lock Ideal -->
+  <rect x="40" y="705" width="880" height="135" class="card-bg" />
+  <text x="60" y="735" class="card-title">The 5 / 5 Lock Ideal: Native Shielded Payments &amp; Mining</text>
+  <text x="60" y="760" class="text-main">Receive shielded ZEC directly from an employer, client, or miner payout into an Ironwood unified address (u1...).</text>
+  <text x="60" y="784" class="text-main">Because zero transparent transactions or cross-chain bridges are involved, zero external metadata is generated.</text>
+  <text x="60" y="808" class="text-dim">When native shielded receipt is impossible, use Route 3 (NEAR Intents in Zodl) and hold funds before spending.</text>
+
+  <!-- Footer -->
+  <text x="40" y="865" class="footer-txt">As of 9 Oct 2026 · sources in chapter</text>
+  <text x="670" y="865" class="footer-txt">DeFi Sovereign Vault · Ecosystems</text>
+</svg>

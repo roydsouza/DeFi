@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 900" width="960" height="900">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 24px; font-weight: 700; }
+      .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .card-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .room-bg { fill: #102a38; stroke: #58a6ff; stroke-width: 2; rx: 12px; }
+      .hallway-bg { fill: #1f1b24; stroke: #8957e5; stroke-width: 1.5; rx: 8px; }
+      .card-title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-title-room { fill: #79c0ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 700; }
+      .text-main { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .text-dim { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .badge-warn { fill: #f0883e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .badge-priv { fill: #56d364; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .footer-txt { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="960" height="900" class="bg" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">The Quiet Room with Two Doors: Privacy Operational Security</text>
+  <text x="40" y="74" class="subtitle">Operational security in shielded transactions: leaks happen strictly at the entrances and exits</text>
+
+  <!-- Left Hallway: Entrance Door -->
+  <rect x="40" y="105" width="265" height="490" class="hallway-bg" />
+  <text x="55" y="135" class="card-title">Entrance Hallway</text>
+  <text x="215" y="135" class="badge-warn">LEAKS</text>
+  <text x="55" y="160" class="text-dim">Entering the shielded room:</text>
+
+  <rect x="55" y="180" width="235" height="85" fill="#292033" stroke="#8957e5" stroke-width="1" rx="6" />
+  <text x="68" y="205" class="card-title">Sources</text>
+  <text x="68" y="228" class="text-main">KYC CEX (Coinbase, Kraken)</text>
+  <text x="68" y="248" class="text-main">Transparent addresses (t1...)</text>
+
+  <rect x="55" y="280" width="235" height="135" fill="#292033" stroke="#8957e5" stroke-width="1" rx="6" />
+  <text x="68" y="305" class="card-title">Footprints Left Behind</text>
+  <text x="68" y="328" class="badge-warn">1. Amount: Exact deposit value</text>
+  <text x="68" y="350" class="badge-warn">2. Time: Block timestamp</text>
+  <text x="68" y="372" class="badge-warn">3. IP: Node broadcast address</text>
+  <text x="68" y="394" class="text-dim">Exchange logs bind to real KYC</text>
+
+  <rect x="55" y="430" width="235" height="145" fill="#292033" stroke="#8957e5" stroke-width="1" rx="6" />
+  <text x="68" y="455" class="card-title">Defense Rule</text>
+  <text x="68" y="478" class="text-main">Auto-shield incoming funds.</text>
+  <text x="68" y="500" class="text-main">Do not transact immediately.</text>
+  <text x="68" y="522" class="text-dim">Allow funds to sit in the pool</text>
+  <text x="68" y="542" class="text-dim">to break temporal correlation.</text>
+
+  <!-- Center: The Quiet Room (Shielded Pool) -->
+  <rect x="325" y="105" width="310" height="490" class="room-bg" />
+  <text x="345" y="135" class="card-title-room">The Quiet Room</text>
+  <text x="500" y="135" class="badge-priv">SHIELDED POOL</text>
+  <text x="345" y="160" class="text-dim">4.9M ZEC in Ironwood / Sapling / Orchard</text>
+
+  <rect x="345" y="180" width="270" height="100" fill="#183648" stroke="#58a6ff" stroke-width="1" rx="6" />
+  <text x="360" y="205" class="card-title">Shielded Transfers (z to z)</text>
+  <text x="360" y="228" class="text-main">Sealed envelopes between keys</text>
+  <text x="360" y="248" class="badge-priv">Zero Footprints on Ledger</text>
+  <text x="360" y="268" class="text-dim">Sender, recipient, amount hidden</text>
+
+  <rect x="345" y="295" width="270" height="105" fill="#183648" stroke="#58a6ff" stroke-width="1" rx="6" />
+  <text x="360" y="320" class="card-title">Cryptographic Cloak</text>
+  <text x="360" y="343" class="text-main">Nullifiers prevent double spends</text>
+  <text x="360" y="365" class="text-main">Note commitments hide values</text>
+  <text x="360" y="385" class="text-dim">Formally verified math bounds risk</text>
+
+  <rect x="345" y="415" width="270" height="160" fill="#183648" stroke="#58a6ff" stroke-width="1" rx="6" />
+  <text x="360" y="440" class="card-title">Inside-the-Room Rule</text>
+  <text x="360" y="463" class="text-main">Keep funds shielded.</text>
+  <text x="360" y="485" class="text-main">Split large sums into chunks.</text>
+  <text x="360" y="507" class="text-dim">Use unified addresses (u1...).</text>
+  <text x="360" y="527" class="text-dim">Share viewing keys selectively</text>
+  <text x="360" y="547" class="text-dim">with accountants, not the world.</text>
+
+  <!-- Right Hallway: Exit Door -->
+  <rect x="655" y="105" width="265" height="490" class="hallway-bg" />
+  <text x="670" y="135" class="card-title">Exit Hallway</text>
+  <text x="830" y="135" class="badge-warn">LEAKS</text>
+  <text x="670" y="160" class="text-dim">Leaving the shielded room:</text>
+
+  <rect x="670" y="180" width="235" height="85" fill="#292033" stroke="#8957e5" stroke-width="1" rx="6" />
+  <text x="683" y="205" class="card-title">Destinations</text>
+  <text x="683" y="228" class="text-main">CEX deposit addresses</text>
+  <text x="683" y="248" class="text-main">Public BTC / ETH / SOL chains</text>
+
+  <rect x="670" y="280" width="235" height="135" fill="#292033" stroke="#8957e5" stroke-width="1" rx="6" />
+  <text x="683" y="305" class="card-title">Matching Footprints</text>
+  <text x="683" y="328" class="badge-warn">1. Amount match: 100 in/out</text>
+  <text x="683" y="350" class="badge-warn">2. Correlated timestamps</text>
+  <text x="683" y="372" class="badge-warn">3. Reused destination tags</text>
+  <text x="683" y="394" class="text-dim">Metadata links exit to door</text>
+
+  <rect x="670" y="430" width="235" height="145" fill="#292033" stroke="#8957e5" stroke-width="1" rx="6" />
+  <text x="683" y="455" class="card-title">Defense Rule</text>
+  <text x="683" y="478" class="text-main">Never exit full exact balance.</text>
+  <text x="683" y="500" class="text-main">Stagger withdrawal times.</text>
+  <text x="683" y="522" class="text-dim">Deshield in random fractions.</text>
+  <text x="683" y="542" class="text-dim">Vary destination recipients.</text>
+
+  <!-- Bottom Panel: Operational Summary -->
+  <rect x="40" y="620" width="880" height="220" class="card-bg" />
+  <text x="60" y="650" class="card-title">The Field Golden Rule: "Change Your Shoes Between Doors"</text>
+  <text x="60" y="676" class="text-main">1. Breaking Amount Correlation: If you shield 14.523 ZEC and deshield 14.523 ZEC an hour later,</text>
+  <text x="60" y="698" class="text-main">an outside observer does not need zero-knowledge math to know both transactions belong to you.</text>
+  <text x="60" y="724" class="text-main">2. Breaking Time Correlation: Introduce deliberate delays (hours or days) between shielding and unshielding.</text>
+  <text x="60" y="750" class="text-main">3. Managing Network Metadata: Use a personal Zebra node or Tor/VPN when broadcasting transactions to avoid IP linkage.</text>
+  <text x="60" y="776" class="text-dim">4. Viewing Key Discipline: Financial privacy is a right; compliance is lawful. Use viewing keys for audit trails</text>
+  <text x="60" y="796" class="text-dim">without publishing transaction records to the public block explorer.</text>
+  <text x="60" y="820" class="badge-priv">Result: Cryptographic anonymity maintained end-to-end</text>
+
+  <!-- Footer -->
+  <text x="40" y="870" class="footer-txt">As of 9 Oct 2026 · sources in chapter</text>
+  <text x="670" y="870" class="footer-txt">DeFi Sovereign Vault · Ecosystems</text>
+</svg>

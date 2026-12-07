@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840" width="960" height="840" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">The Asset-Class Atlas: Distributed RWAs</title>
+  <desc id="desc">Proportional treemap atlas of distributed real-world assets on public blockchains sized by value ($39.0B total), showing top tokens and primary settlement chains.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#091124"/>
+      <stop offset="100%" stop-color="#050711"/>
+    </linearGradient>
+
+    <linearGradient id="t-treasuries" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f2356"/>
+    </linearGradient>
+
+    <linearGradient id="t-credit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+
+    <linearGradient id="t-commodities" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#854d0e"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+
+    <linearGradient id="t-active" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+
+    <linearGradient id="t-stocks" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+
+    <linearGradient id="t-pe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="t-re" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#831843"/>
+      <stop offset="100%" stop-color="#500724"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .territory-title { font-size: 16px; font-weight: 800; fill: #ffffff; letter-spacing: 0.03em; }
+      .territory-val { font-size: 14px; font-weight: 800; }
+      .t-detail { font-size: 14px; font-weight: 400; fill: #e2e8f0; }
+      .t-tokens { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="960" height="840" fill="url(#bg-grad)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="840" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="838" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans hdr-title" x="0" y="24">THE ASSET-CLASS ATLAS · DISTRIBUTED RWAs ($39.0B)</text>
+    <text class="font-sans hdr-sub" x="0" y="46">Proportional breakdown of liquid real-world assets on public chains (RWA.xyz, 9 Oct 2026).</text>
+  </g>
+
+  <!-- Compass Rose -->
+  <g transform="translate(760, 20)">
+    <rect width="176" height="48" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text class="font-mono" x="88" y="20" font-size="14px" font-weight="700" fill="#38bdf8" text-anchor="middle">LIQUIDITY →</text>
+    <text class="font-mono" x="88" y="38" font-size="14px" font-weight="700" fill="#f43f5e" text-anchor="middle">WEIRDNESS →</text>
+  </g>
+
+  <!-- 1. Treasuries -->
+  <g transform="translate(24, 76)" filter="url(#shadow)">
+    <rect width="580" height="340" rx="8" fill="url(#t-treasuries)" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="340" rx="3" fill="#60a5fa"/>
+    <text class="font-mono territory-title" x="18" y="32">1. US TREASURIES &amp; CASH</text>
+    <text class="font-mono territory-val" x="564" y="32" fill="#93c5fd" text-anchor="end">$14.95B (38%)</text>
+    <line x1="18" y1="44" x2="564" y2="44" stroke="#1d4ed8" stroke-width="1"/>
+    
+    <text class="font-sans t-detail" x="18" y="70">Primary Collateral of the On-Chain Economy</text>
+    <text class="font-sans t-detail" x="18" y="92">Pays T-bill rate (~3.4–3.9% 7d yield) with 24/7 transfers.</text>
+    
+    <text class="font-sans t-tokens" x="18" y="130">• Circle USYC ($2.40B)</text>
+    <text class="font-sans t-tokens" x="18" y="152">• Ondo USDY ($2.32B on 13 chains)</text>
+    <text class="font-sans t-tokens" x="18" y="174">• BlackRock BUIDL ($2.20B on 9 chains)</text>
+    <text class="font-sans t-tokens" x="18" y="196">• Franklin Templeton BENJI / iBENJI ($2.48B)</text>
+    <text class="font-sans t-tokens" x="18" y="218">• WisdomTree WTGXX ($1.23B)</text>
+    <text class="font-sans t-tokens" x="18" y="240">• JPMorgan AM JLTXX ($0.74B)</text>
+    
+    <text class="font-sans t-detail" x="18" y="280">Primary chains: Ethereum, Stellar, Solana, Arbitrum.</text>
+    <text class="font-sans t-detail" x="18" y="302">Platforms: Securitize ($4.5B), Ondo ($3.9B).</text>
+  </g>
+
+  <!-- 2. Credit -->
+  <g transform="translate(616, 76)" filter="url(#shadow)">
+    <rect width="320" height="230" rx="8" fill="url(#t-credit)" stroke="#10b981" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="230" rx="3" fill="#34d399"/>
+    <text class="font-mono territory-title" x="16" y="28">2. CREDIT</text>
+    <text class="font-mono territory-val" x="306" y="28" fill="#6ee7b7" text-anchor="end">$8.0B</text>
+    <line x1="16" y1="38" x2="306" y2="38" stroke="#047857" stroke-width="1"/>
+    
+    <text class="font-sans t-tokens" x="16" y="64">• Maple syrupUSDC ($1.03B)</text>
+    <text class="font-sans t-tokens" x="16" y="86">• Janus Henderson JAAA ($0.59B)</text>
+    <text class="font-sans t-tokens" x="16" y="108">• Blockstream Liquid notes</text>
+    <text class="font-sans t-tokens" x="16" y="130">• Huma &amp; OnRe (Solana)</text>
+    
+    <text class="font-sans t-detail" x="16" y="166">Platforms: STOKR ($1.54B),</text>
+    <text class="font-sans t-detail" x="16" y="186">Maple ($1.0B), Centrifuge ($0.64B).</text>
+    <text class="font-sans t-detail" x="16" y="206">Chains: ETH ($2.9B), SOL ($1.4B).</text>
+  </g>
+
+  <!-- 3. Commodities -->
+  <g transform="translate(616, 318)" filter="url(#shadow)">
+    <rect width="320" height="98" rx="8" fill="url(#t-commodities)" stroke="#eab308" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="98" rx="3" fill="#facc15"/>
+    <text class="font-mono territory-title" x="16" y="26">3. COMMODITIES</text>
+    <text class="font-mono territory-val" x="306" y="26" fill="#fde047" text-anchor="end">$5.2B</text>
+    <line x1="16" y1="36" x2="306" y2="36" stroke="#854d0e" stroke-width="1"/>
+    <text class="font-sans t-tokens" x="16" y="58">• Tether Gold (XAUT): $3.0B</text>
+    <text class="font-sans t-tokens" x="16" y="78">• Paxos Gold (PAXG): $1.8B</text>
+  </g>
+
+  <!-- 4. Active Strategies -->
+  <g transform="translate(24, 428)" filter="url(#shadow)">
+    <rect width="450" height="170" rx="8" fill="url(#t-active)" stroke="#a855f7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="170" rx="3" fill="#c084fc"/>
+    <text class="font-mono territory-title" x="18" y="28">4. ACTIVE STRATEGIES</text>
+    <text class="font-mono territory-val" x="434" y="28" fill="#e9d5ff" text-anchor="end">$4.1B</text>
+    <line x1="18" y1="38" x2="434" y2="38" stroke="#581c87" stroke-width="1"/>
+    
+    <text class="font-sans t-tokens" x="18" y="64">• Spiko Euro Overnight (Amundi): $1.6B</text>
+    <text class="font-sans t-tokens" x="18" y="86">• Ethena Staked USDe: $1.2B</text>
+    <text class="font-sans t-tokens" x="18" y="108">• Bitwise Crypto Carry Fund (13.5% yield)</text>
+    
+    <text class="font-sans t-detail" x="18" y="140">Delta-neutral basis trades wrapped into tokens.</text>
+  </g>
+
+  <!-- 5. Tokenised Stocks -->
+  <g transform="translate(486, 428)" filter="url(#shadow)">
+    <rect width="450" height="170" rx="8" fill="url(#t-stocks)" stroke="#0284c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="170" rx="3" fill="#38bdf8"/>
+    <text class="font-mono territory-title" x="18" y="28">5. TOKENISED STOCKS</text>
+    <text class="font-mono territory-val" x="434" y="28" fill="#bae6fd" text-anchor="end">$3.2B</text>
+    <line x1="18" y1="38" x2="434" y2="38" stroke="#0369a1" stroke-width="1"/>
+    
+    <text class="font-sans t-tokens" x="18" y="64">• Ondo Global Markets: $0.91B</text>
+    <text class="font-sans t-tokens" x="18" y="86">• bStocks: $0.88B | xStocks: $0.59B</text>
+    <text class="font-sans t-tokens" x="18" y="108">• Securitize: $0.40B | Robinhood L2: $0.14B</text>
+    
+    <text class="font-sans t-detail" x="18" y="140">4.3M holders · $11B monthly volume.</text>
+    <text class="font-sans t-detail" x="18" y="158">Leading chains: BNB ($1.17B), Arbitrum.</text>
+  </g>
+
+  <!-- 6. Private Equity & VC -->
+  <g transform="translate(24, 610)" filter="url(#shadow)">
+    <rect width="630" height="180" rx="8" fill="url(#t-pe)" stroke="#64748b" stroke-width="1.2"/>
+    <text class="font-mono territory-title" x="18" y="28">6. PRIVATE EQUITY &amp; VENTURE</text>
+    <text class="font-mono territory-val" x="614" y="28" fill="#cbd5e1" text-anchor="end">$2.3B ($1.3B PE + $1.0B VC)</text>
+    <line x1="18" y1="38" x2="614" y2="38" stroke="#334155" stroke-width="1"/>
+    
+    <text class="font-sans t-tokens" x="18" y="64">• Securitize feeder funds (KKR, Hamilton Lane)</text>
+    <text class="font-sans t-tokens" x="18" y="86">• Non-US Government Debt: $0.9B</text>
+    <text class="font-sans t-detail" x="18" y="118">Modest tokenised feeder wrappers offering private allocation.</text>
+    <text class="font-sans t-detail" x="18" y="140">Illiquidity remains illiquid; wrappers merely digitise registers.</text>
+  </g>
+
+  <!-- 7. Real Estate -->
+  <g transform="translate(666, 610)" filter="url(#shadow)">
+    <rect width="270" height="180" rx="8" fill="url(#t-re)" stroke="#f43f5e" stroke-width="1.2"/>
+    <text class="font-mono territory-title" x="16" y="28">7. REAL ESTATE</text>
+    <text class="font-mono territory-val" x="256" y="28" fill="#fda4af" text-anchor="end">$0.23B</text>
+    <line x1="16" y1="38" x2="256" y2="38" stroke="#881337" stroke-width="1"/>
+    
+    <text class="font-sans t-detail" x="16" y="64">The Rounding Error</text>
+    <text class="font-sans t-detail" x="16" y="86">2018's poster child remains</text>
+    <text class="font-sans t-detail" x="16" y="106">illiquid and fragmented.</text>
+    <text class="font-sans t-detail" x="16" y="136">Rule: Tokenisation adds</text>
+    <text class="font-sans t-detail" x="16" y="156">liquidity only where a liquid</text>
+    <text class="font-sans t-detail" x="16" y="174">market already wants to exist.</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 804)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840" width="960" height="840" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Five Doors In: How Institutions Enter Public Chains</title>
+  <desc id="desc">Left-to-right institutional adoption pipeline gradient from pure TradFi exposure (ETFs) to pure permissionless DeFi participation.</desc>
+  <defs>
+    <linearGradient id="doors-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060914"/>
+      <stop offset="50%" stop-color="#0b1226"/>
+      <stop offset="100%" stop-color="#070a16"/>
+    </linearGradient>
+
+    <linearGradient id="spectrum-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="25%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="75%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="door-d1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="door-d2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e7490"/>
+      <stop offset="100%" stop-color="#155e75"/>
+    </linearGradient>
+
+    <linearGradient id="door-d3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+
+    <linearGradient id="door-d4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+
+    <linearGradient id="door-d5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .door-badge { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+      .door-title { font-size: 15px; font-weight: 700; fill: #ffffff; }
+      .door-desc { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+      
+      .spectrum-label { font-size: 14px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="960" height="840" fill="url(#doors-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="840" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="838" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HEADER -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans hdr-title" x="0" y="24">FIVE DOORS IN · HOW INSTITUTIONS USE PUBLIC CHAINS</text>
+    <text class="font-sans hdr-sub" x="0" y="46">The spectrum of institutional entry: from holding off-chain wrappers to native DeFi protocols.</text>
+  </g>
+
+  <!-- Spectrum Bar -->
+  <g transform="translate(24, 76)" filter="url(#shadow)">
+    <rect width="912" height="34" rx="6" fill="url(#spectrum-bar)"/>
+    <text class="font-mono spectrum-label" x="16" y="22">← PURE TRADFI EXPOSURE (OFF-CHAIN)</text>
+    <text class="font-mono spectrum-label" x="896" y="22" text-anchor="end">PURE DEFI INTEGRATION (ON-CHAIN) →</text>
+  </g>
+
+  <!-- ================= 5 DOORS ================= -->
+
+  <!-- DOOR 1 -->
+  <g transform="translate(24, 126)" filter="url(#shadow)">
+    <rect width="912" height="118" rx="8" fill="url(#door-d1)" stroke="#3b82f6" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="118" rx="3" fill="#60a5fa"/>
+    
+    <text class="font-mono door-badge" x="18" y="25" fill="#60a5fa">DOOR 1 · HOLD THE ASSET</text>
+    <text class="font-sans door-title" x="250" y="25">ETFs &amp; TREASURY VEHICLES</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#334155" stroke-width="1"/>
+    
+    <text class="font-sans door-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="600">Spot &amp; Staking ETFs:</tspan> BlackRock ETHA ($8.7B) + ETHB staking fund; Bitwise BSOL with native Solana staking.</text>
+    <text class="font-sans door-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="600">Public Treasury Giants:</tspan> BitMine &amp; SharpLink holding over 4M ETH; Forward Industries &amp; DDC on Solana.</text>
+    <text class="font-sans door-desc" x="18" y="98">• <tspan fill="#94a3b8">Mechanism:</tspan> Traditional brokerage wrappers holding bearer crypto assets in qualified custodians.</text>
+  </g>
+
+  <!-- DOOR 2 -->
+  <g transform="translate(24, 258)" filter="url(#shadow)">
+    <rect width="912" height="126" rx="8" fill="url(#door-d2)" stroke="#06b6d4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="126" rx="3" fill="#22d3ee"/>
+    
+    <text class="font-mono door-badge" x="18" y="25" fill="#22d3ee">DOOR 2 · ISSUE MONEY</text>
+    <text class="font-sans door-title" x="250" y="25">STABLECOINS &amp; DEPOSIT TOKENS</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#164e63" stroke-width="1"/>
+    
+    <text class="font-sans door-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="600">Stablecoins ($294B–$305B):</tspan> Tether USDT ($184B), Circle USDC, PayPal PYUSD, Global Dollar USDG.</text>
+    <text class="font-sans door-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="600">Regulated Bank Deposit Tokens:</tspan> JPMorgan JPMD live on Base L2; SocGen-FORGE EURCV &amp; USDCV.</text>
+    <text class="font-sans door-desc" x="18" y="98">• <tspan fill="#ffffff" font-weight="600">Regulatory Framework:</tspan> US GENIUS Act signed July 2025 (mandatory compliance by Jan 2027); EU MiCA in force.</text>
+    <text class="font-sans door-desc" x="18" y="116">• <tspan fill="#94a3b8">Key Difference:</tspan> Stablecoins = claims on reserve T-bills; Deposit tokens = claims directly on bank balance sheets.</text>
+  </g>
+
+  <!-- DOOR 3 -->
+  <g transform="translate(24, 398)" filter="url(#shadow)">
+    <rect width="912" height="126" rx="8" fill="url(#door-d3)" stroke="#10b981" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="126" rx="3" fill="#34d399"/>
+    
+    <text class="font-mono door-badge" x="18" y="25" fill="#34d399">DOOR 3 · TOKENISE ASSETS</text>
+    <text class="font-sans door-title" x="250" y="25">FUNDS, STOCKS &amp; CENTRAL PLUMBING</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#065f46" stroke-width="1"/>
+    
+    <text class="font-sans door-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="600">Tokenised Treasuries ($14.95B):</tspan> Franklin BENJI ($2.61B), Circle USYC ($2.4B), BlackRock BUIDL ($2.2B on 9 chains).</text>
+    <text class="font-sans door-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="600">Tokenisation Platforms:</tspan> Securitize ($4.5B), Ondo ($3.9B across 460 assets), Spiko, Paxos, Centrifuge.</text>
+    <text class="font-sans door-desc" x="18" y="98">• <tspan fill="#ffffff" font-weight="600">DTCC Tokenisation (July 2026):</tspan> Central depository tokenised DTC securities; live production rollout Oct 2026.</text>
+    <text class="font-sans door-desc" x="18" y="116">• <tspan fill="#94a3b8">The Core Pattern:</tspan> Public blockchain rails + permissioned allowlists with transfer hooks and freeze keys.</text>
+  </g>
+
+  <!-- DOOR 4 -->
+  <g transform="translate(24, 538)" filter="url(#shadow)">
+    <rect width="912" height="118" rx="8" fill="url(#door-d4)" stroke="#f59e0b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="118" rx="3" fill="#fbbf24"/>
+    
+    <text class="font-mono door-badge" x="18" y="25" fill="#fbbf24">DOOR 4 · SETTLE &amp; PAY</text>
+    <text class="font-sans door-title" x="250" y="25">ATOMIC DVP &amp; PAYMENT NETWORKS</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#78350f" stroke-width="1"/>
+    
+    <text class="font-sans door-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="600">Card Networks on Public Rails:</tspan> Visa settles merchant partner flows in USDC on Ethereum and Solana.</text>
+    <text class="font-sans door-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="600">Atomic DvP Settlement:</tspan> JPMorgan arranged Galaxy's $50M commercial paper, issued on Solana and settled in USDC (DvP).</text>
+    <text class="font-sans door-desc" x="18" y="98">• <tspan fill="#ffffff" font-weight="600">Purpose-Built Payment Rails:</tspan> Circle's Arc L1 (Aave deployed) and Stripe's Tempo L1 (BUIDL &amp; USDY deployed).</text>
+  </g>
+
+  <!-- DOOR 5 -->
+  <g transform="translate(24, 670)" filter="url(#shadow)">
+    <rect width="912" height="118" rx="8" fill="url(#door-d5)" stroke="#8b5cf6" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="118" rx="3" fill="#a78bfa"/>
+    
+    <text class="font-mono door-badge" x="18" y="25" fill="#a78bfa">DOOR 5 · USE DEFI DIRECTLY</text>
+    <text class="font-sans door-title" x="275" y="25">BORROWING, LENDING &amp; COLLATERAL</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#4c1d95" stroke-width="1"/>
+    
+    <text class="font-sans door-desc" x="18" y="58">• <tspan fill="#ffffff" font-weight="600">Aave Horizon &amp; V4 Spokes:</tspan> Permissioned institutional spoke borrowing stables against tokenised Treasuries.</text>
+    <text class="font-sans door-desc" x="18" y="78">• <tspan fill="#ffffff" font-weight="600">Morpho on Base:</tspan> Powers Coinbase's consumer Bitcoin-backed retail lending directly via smart contracts.</text>
+    <text class="font-sans door-desc" x="18" y="98">• <tspan fill="#ffffff" font-weight="600">BUIDL as Prime Collateral:</tspan> Ethena USDtb ($470M) backed by BUIDL; fund tokens become stablecoin reserves.</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 804)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

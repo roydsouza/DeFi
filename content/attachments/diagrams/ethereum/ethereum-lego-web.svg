@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1020" width="960" height="1020" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">The Lego Web: DeFi Dependency Graph</title>
+  <desc id="desc">Composable money legos graph showing how ETH flows through Lido stETH, Aave and Morpho lending, curated vaults, sUSDS and USDe stablecoins, up to Pendle yield splits, with Chainlink oracles and L2 bridges.</desc>
+  <defs>
+    <linearGradient id="lego-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0c1326"/>
+      <stop offset="100%" stop-color="#070a14"/>
+    </linearGradient>
+
+    <linearGradient id="node-eth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="node-lido" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+
+    <linearGradient id="node-lend" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#052e16"/>
+    </linearGradient>
+
+    <linearGradient id="node-vault" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+
+    <linearGradient id="node-pendle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#701a75"/>
+      <stop offset="100%" stop-color="#4a044e"/>
+    </linearGradient>
+
+    <linearGradient id="oracle-card" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+
+    <linearGradient id="bridge-card" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .title-text { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .subtitle-text { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .node-title { font-size: 15px; font-weight: 700; fill: #ffffff; }
+      .node-badge { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+      .node-stat { font-size: 14px; font-weight: 700; fill: #38bdf8; text-anchor: end; }
+      .node-desc { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+    </style>
+  </defs>
+
+  <rect width="960" height="1020" fill="url(#lego-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="1020" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="1018" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HEADER -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans title-text" x="0" y="22">THE LEGO WEB · COMPOSABLE DEFI DEPENDENCY GRAPH</text>
+    <text class="font-sans subtitle-text" x="0" y="44">Recursive liquidity cascades, oracle dependencies, and bridge connections (Ethereum L1 Mainnet).</text>
+  </g>
+
+  <!-- SIDE CARDS: ORACLES & BRIDGES (RIGHT SIDE) -->
+  <g transform="translate(680, 80)" filter="url(#shadow)">
+    <!-- Oracles Card -->
+    <rect width="256" height="300" rx="8" fill="url(#oracle-card)" stroke="#3b82f6" stroke-width="1.2"/>
+    <text class="font-mono node-badge" x="16" y="24" fill="#60a5fa">ORACLES (CHAINLINK)</text>
+    <line x1="16" y1="34" x2="240" y2="34" stroke="#1e40af" stroke-width="1"/>
+    <text class="font-sans node-desc" x="16" y="58">• Continuous Price Feeds</text>
+    <text class="font-sans node-desc" x="16" y="80">• Eyes on every lending node</text>
+    <text class="font-sans node-desc" x="16" y="102">• Monitors collateral health</text>
+    <text class="font-sans node-desc" x="16" y="124">• Triggers liquidations on-chain</text>
+    <text class="font-sans node-desc" x="16" y="156">• If feed lags or pauses:</text>
+    <text class="font-sans node-desc" x="16" y="178">  bad debt spreads to vaults.</text>
+    <text class="font-sans node-desc" x="16" y="210">• Secures $14.5B on Aave</text>
+    <text class="font-sans node-desc" x="16" y="232">• Secures $5.1B on Morpho</text>
+  </g>
+
+  <g transform="translate(680, 404)" filter="url(#shadow)">
+    <!-- Bridges Card -->
+    <rect width="256" height="290" rx="8" fill="url(#bridge-card)" stroke="#14b8a6" stroke-width="1.2"/>
+    <text class="font-mono node-badge" x="16" y="24" fill="#2dd4bf">BRIDGES (SKYBRIDGES)</text>
+    <line x1="16" y1="34" x2="240" y2="34" stroke="#0f766e" stroke-width="1"/>
+    <text class="font-sans node-desc" x="16" y="58">• Arbitrum Bridge ($3.6B)</text>
+    <text class="font-sans node-desc" x="16" y="80">• Base Bridge ($3.0B)</text>
+    <text class="font-sans node-desc" x="16" y="102">• LayerZero ($7.1B)</text>
+    <text class="font-sans node-desc" x="16" y="124">• Chainlink CCIP ($1.5B)</text>
+    <text class="font-sans node-desc" x="16" y="156">• Wormhole Portal ($1.4B)</text>
+    <text class="font-sans node-desc" x="16" y="178">• Tether USDT0 ($3.3B)</text>
+    <text class="font-sans node-desc" x="16" y="210">• Skybridges move value</text>
+    <text class="font-sans node-desc" x="16" y="232">  to rollups &amp; L2s.</text>
+  </g>
+
+  <!-- ================= LEVEL 1: NATIVE ETH ================= -->
+  <g transform="translate(24, 80)" filter="url(#shadow)">
+    <rect width="630" height="88" rx="8" fill="url(#node-eth)" stroke="#475569" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="88" rx="3" fill="#cbd5e1"/>
+    <text class="font-mono node-badge" x="18" y="24" fill="#cbd5e1">LEVEL 1 · NATIVE COLLATERAL</text>
+    <text class="font-sans node-title" x="18" y="46">ETHER (ETH)</text>
+    <text class="font-sans node-stat" x="614" y="46">Native asset</text>
+    <line x1="18" y1="56" x2="614" y2="56" stroke="#334155" stroke-width="1"/>
+    <text class="font-sans node-desc" x="18" y="74">The base sovereign money powering Gas, Proof-of-Stake, and Prime Liquidity.</text>
+  </g>
+
+  <!-- Level 1 -> Level 2 Link -->
+  <path d="M 339 168 L 339 192" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="339,196 334,188 344,188" fill="#0284c7"/>
+
+  <!-- ================= LEVEL 2: LIQUID STAKING (LIDO) ================= -->
+  <g transform="translate(24, 198)" filter="url(#shadow)">
+    <rect width="630" height="94" rx="8" fill="url(#node-lido)" stroke="#0284c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="94" rx="3" fill="#38bdf8"/>
+    <text class="font-mono node-badge" x="18" y="24" fill="#38bdf8">LEVEL 2 · LIQUID STAKING</text>
+    <text class="font-sans node-title" x="18" y="46">LIDO stETH</text>
+    <text class="font-sans node-stat" x="614" y="46">TVL: $24.1B (Largest on ETH)</text>
+    <line x1="18" y1="56" x2="614" y2="56" stroke="#075985" stroke-width="1"/>
+    <text class="font-sans node-desc" x="18" y="72">• Stakes ETH with node operators → receives yield-bearing stETH.</text>
+    <text class="font-sans node-desc" x="18" y="88">• Foundational prime collateral across the credit ecosystem.</text>
+  </g>
+
+  <!-- Level 2 -> Level 3 Split Links -->
+  <path d="M 178 292 L 178 316" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="178,320 173,312 183,312" fill="#16a34a"/>
+  
+  <path d="M 500 292 L 500 316" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="500,320 495,312 505,312" fill="#16a34a"/>
+
+  <!-- ================= LEVEL 3: LENDING & BORROWING ================= -->
+  <!-- Aave Node (Left) -->
+  <g transform="translate(24, 322)" filter="url(#shadow)">
+    <rect width="305" height="118" rx="8" fill="url(#node-lend)" stroke="#22c55e" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="118" rx="3" fill="#4ade80"/>
+    <text class="font-mono node-badge" x="16" y="24" fill="#4ade80">LEVEL 3A · POOLED LENDING</text>
+    <text class="font-sans node-title" x="16" y="46">AAVE V3 / V4</text>
+    <text class="font-sans node-stat" x="290" y="46">V3 TVL: $14.5B</text>
+    <line x1="16" y1="56" x2="290" y2="56" stroke="#166534" stroke-width="1"/>
+    <text class="font-sans node-desc" x="16" y="74">• Deposit stETH as collateral.</text>
+    <text class="font-sans node-desc" x="16" y="92">• Borrow USDC / GHO against health factor.</text>
+    <text class="font-sans node-desc" x="16" y="110">• V4 Hub-and-Spoke (Live March 2026).</text>
+  </g>
+
+  <!-- Morpho Node (Right) -->
+  <g transform="translate(349, 322)" filter="url(#shadow)">
+    <rect width="305" height="118" rx="8" fill="url(#node-lend)" stroke="#22c55e" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="118" rx="3" fill="#4ade80"/>
+    <text class="font-mono node-badge" x="16" y="24" fill="#4ade80">LEVEL 3B · ISOLATED LENDING</text>
+    <text class="font-sans node-title" x="16" y="46">MORPHO BLUE</text>
+    <text class="font-sans node-stat" x="290" y="46">TVL: $5.1B</text>
+    <line x1="16" y1="56" x2="290" y2="56" stroke="#166534" stroke-width="1"/>
+    <text class="font-sans node-desc" x="16" y="74">• Immutable isolated pairs (stETH / USDC).</text>
+    <text class="font-sans node-desc" x="16" y="92">• Risk curators (Gauntlet, Steakhouse).</text>
+    <text class="font-sans node-desc" x="16" y="110">• Feeds into ERC-4626 curated vaults.</text>
+  </g>
+
+  <!-- Convergence Link -->
+  <path d="M 176 440 L 176 460 L 339 460 L 339 472" stroke="#a855f7" stroke-width="2"/>
+  <path d="M 502 440 L 502 460 L 339 460" stroke="#a855f7" stroke-width="2"/>
+  <polygon points="339,476 334,468 344,468" fill="#a855f7"/>
+
+  <!-- ================= LEVEL 4: CURATED VAULTS & STABLECOINS ================= -->
+  <g transform="translate(24, 480)" filter="url(#shadow)">
+    <rect width="630" height="130" rx="8" fill="url(#node-vault)" stroke="#a855f7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="130" rx="3" fill="#c084fc"/>
+    <text class="font-mono node-badge" x="18" y="24" fill="#c084fc">LEVEL 4 · CURATED VAULTS &amp; STABLECOIN COLLATERAL</text>
+    <text class="font-sans node-title" x="18" y="46">MORPHO VAULTS &amp; STABLECOIN COMPOSITION</text>
+    <text class="font-sans node-stat" x="614" y="46">Curated vaults</text>
+    <line x1="18" y1="56" x2="614" y2="56" stroke="#4c1d95" stroke-width="1"/>
+    <text class="font-sans node-desc" x="18" y="74">• Deposits USDC into vaults curated by Gauntlet or Steakhouse.</text>
+    <text class="font-sans node-desc" x="18" y="92">• Vault allocates across isolated markets accepting synthetic assets:</text>
+    <text class="font-sans node-desc" x="18" y="110">• sUSDS (Sky / Maker, savings rate) &amp; USDe (Ethena basis, $4.8B).</text>
+  </g>
+
+  <!-- Level 4 -> Level 5 Link -->
+  <path d="M 339 610 L 339 634" stroke="#c026d3" stroke-width="2"/>
+  <polygon points="339,638 334,630 344,630" fill="#c026d3"/>
+
+  <!-- ================= LEVEL 5: YIELD TOKENISATION (PENDLE) ================= -->
+  <g transform="translate(24, 642)" filter="url(#shadow)">
+    <rect width="630" height="140" rx="8" fill="url(#node-pendle)" stroke="#d946ef" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="140" rx="3" fill="#f472b6"/>
+    <text class="font-mono node-badge" x="18" y="24" fill="#f472b6">LEVEL 5 · YIELD STRIPPING &amp; FIXED INCOME</text>
+    <text class="font-sans node-title" x="18" y="46">PENDLE FINANCE</text>
+    <text class="font-sans node-stat" x="614" y="46">Yield markets</text>
+    <line x1="18" y1="56" x2="614" y2="56" stroke="#701a75" stroke-width="1"/>
+    <text class="font-sans node-desc" x="18" y="74">• Splits yield-bearing positions into two distinct token instruments:</text>
+    <text class="font-sans node-desc" x="18" y="94">  - Principal Token (PT): Fixed-rate zero-coupon bond redeeming 1:1.</text>
+    <text class="font-sans node-desc" x="18" y="114">  - Yield Token (YT): Leveraged floating yield &amp; incentive points.</text>
+  </g>
+
+  <!-- Cascading Risk Warning Footer Box -->
+  <g transform="translate(24, 796)" filter="url(#shadow)">
+    <rect width="912" height="130" rx="8" fill="#1f1118" stroke="#f43f5e" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="130" rx="3" fill="#f43f5e"/>
+    <text class="font-mono node-badge" x="18" y="24" fill="#f43f5e">⚠️ THE COMPOSED RISK CASCADE · PULLING ONE BRICK WOBBLES THE TOWER</text>
+    <line x1="18" y1="34" x2="894" y2="34" stroke="#881337" stroke-width="1"/>
+    <text class="font-sans node-desc" x="18" y="56">• A single Pendle PT position on a Morpho vault carries stacked dependencies:</text>
+    <text class="font-sans node-desc" x="18" y="76">  Lido staking slashing risk → Aave/Morpho smart contract risk → Gauntlet curation risk →</text>
+    <text class="font-sans node-desc" x="18" y="96">  Sky/Ethena backing solvency → Chainlink price feed freshness → Pendle AMM liquidity.</text>
+    <text class="font-sans node-desc" x="18" y="116">• If any underlying primitive fails, all composed instruments above it suffer cascade liquidations.</text>
+  </g>
+
+  <!-- Footer Tag -->
+  <g transform="translate(24, 980)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>

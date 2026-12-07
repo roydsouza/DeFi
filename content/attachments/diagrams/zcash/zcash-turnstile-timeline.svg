@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 880" width="960" height="880">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 24px; font-weight: 700; }
+      .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .card-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8px; }
+      .card-bg-alert { fill: #201314; stroke: #f85149; stroke-width: 1.5; rx: 8px; }
+      .card-bg-success { fill: #122118; stroke: #3fb950; stroke-width: 1.5; rx: 8px; }
+      .card-title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-title-alert { fill: #ff7b72; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .card-title-success { fill: #7ee787; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 600; }
+      .date-badge { fill: #e3b341; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; }
+      .text-main { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .text-dim { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+      .metric-num { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 700; }
+      .footer-txt { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="960" height="880" class="bg" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">The Turnstile Holds: The 2026 Soundness Defense</text>
+  <text x="40" y="74" class="subtitle">Chronology of the Orchard vulnerability, circuit sealing, and orderly migration to Ironwood</text>
+
+  <!-- 4 Step Cards Grid (2x2) -->
+  <!-- Panel 1: May 29 Discovery -->
+  <rect x="40" y="105" width="425" height="230" class="card-bg-alert" />
+  <text x="60" y="135" class="date-badge">STAGE 1 · 29 MAY 2026</text>
+  <text x="60" y="162" class="card-title-alert">Flaw Discovered in Orchard Circuit</text>
+  <text x="60" y="190" class="text-main">Taylor Hornby (Shielded Labs audit) finds a critical</text>
+  <text x="60" y="212" class="text-main">soundness bug in Halo 2 elliptic-curve gadgets.</text>
+  <text x="60" y="240" class="text-dim">Theoretical risk: forged proofs could create invisible</text>
+  <text x="60" y="262" class="text-dim">counterfeit ZEC inside the Orchard pool.</text>
+  <text x="60" y="292" class="metric-num">Turnstile: Damage strictly bounded</text>
+
+  <!-- Panel 2: June Sealing & Market Reaction -->
+  <rect x="495" y="105" width="425" height="230" class="card-bg" />
+  <text x="515" y="135" class="date-badge">STAGE 2 · JUNE 2026</text>
+  <text x="515" y="162" class="card-title">Orchard Sealed &amp; Defense Mobilized</text>
+  <text x="515" y="190" class="text-main">Deposits into Orchard halted across wallets.</text>
+  <text x="515" y="212" class="text-main">ZEC market price halves as news breaks.</text>
+  <text x="515" y="240" class="text-dim">Decision made: no quick patch. Build a brand-new</text>
+  <text x="515" y="262" class="text-dim">formally verified pool rather than patch in-place.</text>
+  <text x="515" y="292" class="metric-num">Zero Supply Inflation Escaped Turnstile</text>
+
+  <!-- Panel 3: July 28 Ironwood Activation -->
+  <rect x="40" y="355" width="425" height="230" class="card-bg-success" />
+  <text x="60" y="385" class="date-badge">STAGE 3 · 28 JULY 2026</text>
+  <text x="60" y="412" class="card-title-success">Ironwood Activates (NU6.3)</text>
+  <text x="60" y="440" class="text-main">Activated at block 3,428,143 on Zebra full nodes.</text>
+  <text x="60" y="462" class="text-main">Formally verified circuits eliminate gadget bugs.</text>
+  <text x="60" y="490" class="text-dim">First day: ~$80M ZEC crosses turnstile cleanly.</text>
+  <text x="60" y="512" class="text-dim">Turnstile accounting checks each migrated coin.</text>
+  <text x="60" y="542" class="metric-num">Block 3,428,143 · Zebra-only network</text>
+
+  <!-- Panel 4: Autumn Migration & Recovery -->
+  <rect x="495" y="355" width="425" height="230" class="card-bg-success" />
+  <text x="515" y="385" class="date-badge">STAGE 4 · SEPTEMBER - OCTOBER 2026</text>
+  <text x="515" y="412" class="card-title-success">Orderly Migration &amp; Institutional Rally</text>
+  <text x="515" y="440" class="text-main">~88% of Orchard pool migrated (427k ZEC remaining).</text>
+  <text x="515" y="462" class="text-main">Total shielded pool recovers to 4.9M ZEC (~29%).</text>
+  <text x="515" y="490" class="text-dim">Grayscale ZCSH ETF launches; DCG adds $100M.</text>
+  <text x="515" y="512" class="text-dim">Winklevoss files WINK ETF; ZEC re-enters top 10.</text>
+  <text x="515" y="542" class="metric-num">Turnstile Counter: Zero Excess Coins</text>
+
+  <!-- Bottom Panel: Architectural Takeaway -->
+  <rect x="40" y="605" width="880" height="205" class="card-bg" />
+  <text x="60" y="635" class="card-title">The Turnstile Invariant (ZIP 209)</text>
+  <text x="60" y="662" class="text-main">Formula: Net Outflows(Pool_i) &lt;= Total Inflows(Pool_i) enforced at consensus layer.</text>
+  <text x="60" y="688" class="text-main">Even if the zero-knowledge math in a pool is broken, counterfeit coins cannot cross to another pool</text>
+  <text x="60" y="710" class="text-main">or into the transparent world. The monetary integrity of total ZEC supply remains cryptographically intact.</text>
+  <text x="60" y="736" class="text-dim">Why this matters: Every cryptosystem faces undiscovered bugs. Zcash is the only major privacy network</text>
+  <text x="60" y="756" class="text-dim">whose consensus layer was engineered in advance to contain cryptographic failure without halting.</text>
+  <text x="60" y="782" class="date-badge">Result: 2026 bug resolved · Supply verified · Institutional confidence restored</text>
+
+  <!-- Footer -->
+  <text x="40" y="845" class="footer-txt">As of 9 Oct 2026 · sources in chapter</text>
+  <text x="670" y="845" class="footer-txt">DeFi Sovereign Vault · Ecosystems</text>
+</svg>

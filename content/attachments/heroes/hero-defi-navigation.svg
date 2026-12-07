@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">DeFi Vault · Navigation Architecture</title>
+  <desc id="desc">Architectural map of the DeFi vault pillars: Ecosystems, Cryptography, Markets, Institutions, Resilience, and Laboratory.</desc>
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="canvas-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d18"/>
+      <stop offset="50%" stop-color="#0a1426"/>
+      <stop offset="100%" stop-color="#080e1a"/>
+    </linearGradient>
+
+    <!-- Card Background Gradients -->
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111e38"/>
+      <stop offset="100%" stop-color="#0c162a"/>
+    </linearGradient>
+
+    <linearGradient id="card-alert-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#241220"/>
+      <stop offset="100%" stop-color="#140a12"/>
+    </linearGradient>
+
+    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c2340"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="drop-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title-text { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .subtitle-text { font-size: 14.5px; font-weight: 500; fill: #93c5fd; }
+      .card-header { font-size: 16px; font-weight: 700; fill: #f8fafc; letter-spacing: -0.01em; }
+      .tag-text { font-size: 14px; font-weight: 700; letter-spacing: 0.04em; }
+      .bullet-text { font-size: 14.5px; font-weight: 500; fill: #e2e8f0; }
+      .bullet-muted { font-size: 14px; font-weight: 400; fill: #94a3b8; }
+      .card-footer { font-size: 14px; font-weight: 600; fill: #38bdf8; }
+      .card-footer-alert { font-size: 14px; font-weight: 600; fill: #fb7185; }
+    </style>
+  </defs>
+
+  <!-- Deep Canvas -->
+  <rect width="960" height="480" fill="url(#canvas-bg)" rx="14"/>
+
+  <!-- Subtle Blueprint Mesh -->
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid-pattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="480" fill="url(#grid-pattern)" rx="14"/>
+  </g>
+
+  <!-- Border Frame -->
+  <rect x="1" y="1" width="958" height="478" rx="13" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- ================= TOP HEADER BAR ================= -->
+  <g transform="translate(24, 20)" filter="url(#drop-shadow)">
+    <rect width="912" height="66" rx="10" fill="url(#header-grad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="66" rx="3" fill="#38bdf8"/>
+    
+    <!-- Header Title & Tag -->
+    <text class="font-sans title-text" x="22" y="32">DEFI VAULT · THE CRYPTOGRAPHER'S OBSERVATORY</text>
+    <text class="font-sans subtitle-text" x="22" y="53">Decentralized Finance · Multi-Chain Architectures · Post-Quantum Primitives · Systemic Resilience</text>
+    
+    <g transform="translate(714, 18)">
+      <rect width="176" height="30" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+      <text class="font-mono tag-text" x="14" y="20" fill="#38bdf8">🔵 SOVEREIGN BLUE</text>
+    </g>
+  </g>
+
+  <!-- Connector Lines -->
+  <path d="M 170 86 L 170 106" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.6"/>
+  <path d="M 480 86 L 480 106" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.6"/>
+  <path d="M 790 86 L 790 106" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.6"/>
+
+  <!-- ================= ROW 1 CARDS ================= -->
+
+  <!-- Card 1: 20-Ecosystems (Left) -->
+  <g transform="translate(24, 106)" filter="url(#drop-shadow)">
+    <rect width="290" height="168" rx="10" fill="url(#card-grad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <circle cx="20" cy="24" r="5" fill="#38bdf8"/>
+    <text class="font-sans card-header" x="32" y="29">20-Ecosystems</text>
+    <line x1="16" y1="44" x2="274" y2="44" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans bullet-text" x="16" y="68">• Bitcoin <tspan class="bullet-muted">(Taproot, BitVM2, PQC)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="93">• Ethereum <tspan class="bullet-muted">(Blobs, L2s, Restaking)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="118">• Solana <tspan class="bullet-muted">(SVM, Firedancer, Alpenglow)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="143">• Zcash &amp; Cardano <tspan class="bullet-muted">(Halo 2, EUTXO)</tspan></text>
+    <text class="font-sans card-footer" x="16" y="162">→ Cross-L1 Tradeoffs &amp; State</text>
+  </g>
+
+  <!-- Card 2: 30-Cryptography (Center) -->
+  <g transform="translate(334, 106)" filter="url(#drop-shadow)">
+    <rect width="290" height="168" rx="10" fill="url(#card-grad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <circle cx="20" cy="24" r="5" fill="#38bdf8"/>
+    <text class="font-sans card-header" x="32" y="29">30-Cryptography</text>
+    <line x1="16" y1="44" x2="274" y2="44" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans bullet-text" x="16" y="68">• ZK Proofs <tspan class="bullet-muted">(SNARKs, STARKs, zkVM)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="93">• Commitments <tspan class="bullet-muted">(KZG, FRI, IPA)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="118">• Quantum Radar <tspan class="bullet-muted">(Shor vs. Curves)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="143">• Vault Math <tspan class="bullet-muted">(ERC-4626 Rounding)</tspan></text>
+    <text class="font-sans card-footer" x="16" y="162">→ NIST FIPS 203/204/205 Standards</text>
+  </g>
+
+  <!-- Card 3: 60-Resilience (Right) -->
+  <g transform="translate(644, 106)" filter="url(#drop-shadow)">
+    <rect width="292" height="168" rx="10" fill="url(#card-alert-grad)" stroke="#fb7185" stroke-width="1.2"/>
+    <circle cx="20" cy="24" r="5" fill="#fb7185"/>
+    <text class="font-sans card-header" x="32" y="29">60-Resilience &amp; OPSEC</text>
+    <line x1="16" y1="44" x2="276" y2="44" stroke="#3b1121" stroke-width="1"/>
+    
+    <text class="font-sans bullet-text" x="16" y="68">• Threat Matrix <tspan class="bullet-muted">(Decoupled Tiers)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="93">• Capital Exodus <tspan class="bullet-muted">(TradFi → Self-Custody)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="118">• Cold Custody <tspan class="bullet-muted">(Air-Gap Multisig)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="143">• Off-Grid <tspan class="bullet-muted">(Blockstream Satellite)</tspan></text>
+    <text class="font-sans card-footer-alert" x="16" y="162">→ Portability vs. Sovereign Control</text>
+  </g>
+
+  <!-- Connector Lines to Row 2 -->
+  <path d="M 170 274 L 170 294" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.6"/>
+  <path d="M 480 274 L 480 294" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.6"/>
+  <path d="M 790 274 L 790 294" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.6"/>
+
+  <!-- ================= ROW 2 CARDS ================= -->
+
+  <!-- Card 4: 40-Markets & Yield (Left) -->
+  <g transform="translate(24, 294)" filter="url(#drop-shadow)">
+    <rect width="290" height="164" rx="10" fill="url(#card-grad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <circle cx="20" cy="24" r="5" fill="#38bdf8"/>
+    <text class="font-sans card-header" x="32" y="29">40-Markets &amp; Yield</text>
+    <line x1="16" y1="44" x2="274" y2="44" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans bullet-text" x="16" y="68">• Staking &amp; Restaking <tspan class="bullet-muted">(LSTs, EigenLayer)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="93">• Lending Protocols <tspan class="bullet-muted">(Aave, Morpho)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="118">• AMMs &amp; Hooks <tspan class="bullet-muted">(Uniswap v4, LVR)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="143">• Intents &amp; Solvers <tspan class="bullet-muted">(CoW, UniswapX)</tspan></text>
+    <text class="font-sans card-footer" x="16" y="160">→ Structural Yield Mechanics</text>
+  </g>
+
+  <!-- Card 5: 45-Institutions & RWAs (Center) -->
+  <g transform="translate(334, 294)" filter="url(#drop-shadow)">
+    <rect width="290" height="164" rx="10" fill="url(#card-grad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <circle cx="20" cy="24" r="5" fill="#38bdf8"/>
+    <text class="font-sans card-header" x="32" y="29">45-Institutions &amp; RWAs</text>
+    <line x1="16" y1="44" x2="274" y2="44" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans bullet-text" x="16" y="68">• Tokenized T-Bills <tspan class="bullet-muted">(BUIDL, BENJI)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="93">• Institutional Rails <tspan class="bullet-muted">(BlackRock, JPM)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="118">• Private Credit &amp; Gold <tspan class="bullet-muted">(RWAs)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="143">• Real World Collateral <tspan class="bullet-muted">($390B Horizon)</tspan></text>
+    <text class="font-sans card-footer" x="16" y="160">→ Wall Street Settlement On-Chain</text>
+  </g>
+
+  <!-- Card 6: 50-Laboratory & 90-Telemetry (Right) -->
+  <g transform="translate(644, 294)" filter="url(#drop-shadow)">
+    <rect width="292" height="164" rx="10" fill="url(#card-grad)" stroke="#38bdf8" stroke-width="1.2"/>
+    <circle cx="20" cy="24" r="5" fill="#38bdf8"/>
+    <text class="font-sans card-header" x="32" y="29">50-Lab &amp; 90-Telemetry</text>
+    <line x1="16" y1="44" x2="276" y2="44" stroke="#1e293b" stroke-width="1"/>
+    
+    <text class="font-sans bullet-text" x="16" y="68">• Hands-On Tracks <tspan class="bullet-muted">(Rust, ZK Circuits)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="93">• Lab Notebook <tspan class="bullet-muted">(Reproducible CLI)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="118">• Watchtower Tripwires <tspan class="bullet-muted">(Canaries)</tspan></text>
+    <text class="font-sans bullet-text" x="16" y="143">• Jump Points <tspan class="bullet-muted">(DeFiLlama, Solscan, L2)</tspan></text>
+    <text class="font-sans card-footer" x="16" y="160">→ Live Observability &amp; Experimentation</text>
+  </g>
+
+</svg>

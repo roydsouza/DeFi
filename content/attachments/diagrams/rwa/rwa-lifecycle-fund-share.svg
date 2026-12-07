@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 940" width="960" height="940" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Life of a Tokenised Fund Share</title>
+  <desc id="desc">Step-by-step lifecycle pipeline of a tokenised fund share (e.g. BUIDL, BENJI): KYC allowlisting, async subscription, NAV striking, transfer agent minting, collateral utility, and redemption.</desc>
+  <defs>
+    <linearGradient id="fund-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050813"/>
+      <stop offset="50%" stop-color="#091226"/>
+      <stop offset="100%" stop-color="#050711"/>
+    </linearGradient>
+
+    <linearGradient id="step-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131e36"/>
+      <stop offset="100%" stop-color="#0c1322"/>
+    </linearGradient>
+
+    <linearGradient id="legal-tag" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a1438"/>
+      <stop offset="100%" stop-color="#180a22"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      
+      .hdr-title { font-size: 20px; font-weight: 800; fill: #ffffff; letter-spacing: -0.01em; }
+      .hdr-sub { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+      
+      .step-num { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+      .step-title { font-size: 15px; font-weight: 700; fill: #ffffff; }
+      .step-desc { font-size: 14px; font-weight: 400; fill: #cbd5e1; }
+      
+      .tag-title { font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .tag-desc { font-size: 14px; font-weight: 400; fill: #e9d5ff; }
+    </style>
+  </defs>
+
+  <rect width="960" height="940" fill="url(#fund-bg)" rx="12"/>
+
+  <g opacity="0.04" stroke="#38bdf8" stroke-width="1">
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24"/>
+    </pattern>
+    <rect width="960" height="940" fill="url(#grid)" rx="12"/>
+  </g>
+
+  <rect x="1" y="1" width="958" height="938" rx="11" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 20)">
+    <text class="font-sans hdr-title" x="0" y="24">LIFE OF A TOKENISED FUND SHARE · FROM CASH TO REDEMPTION</text>
+    <text class="font-sans hdr-sub" x="0" y="46">How institutional money moves through subscription, NAV striking, on-chain registers, and collateral use.</text>
+  </g>
+
+  <!-- STEP 1 -->
+  <g transform="translate(24, 76)" filter="url(#shadow)">
+    <rect width="912" height="120" rx="8" fill="url(#step-card)" stroke="#3b82f6" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="120" rx="3" fill="#3b82f6"/>
+    <text class="font-mono step-num" x="18" y="25" fill="#60a5fa">STEP 1</text>
+    <text class="font-sans step-title" x="80" y="25">INVESTOR KYC &amp; WALLET ALLOWLISTING</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#1e3a8a" stroke-width="1"/>
+    
+    <text class="font-sans step-desc" x="18" y="58">• Institutional investor completes off-chain KYC/AML verification with transfer agent (Securitize, Benji).</text>
+    <text class="font-sans step-desc" x="18" y="78">• Investor's address is added to smart contract allowlist (ERC-3643 or Token-2022 hook).</text>
+    
+    <rect x="18" y="86" width="876" height="26" rx="4" fill="url(#legal-tag)" stroke="#a855f7" stroke-width="1"/>
+    <text class="font-mono tag-title" x="26" y="104">⚖️ LEGAL STATUS:</text>
+    <text class="font-sans tag-desc" x="160" y="104">Fund wrapper is standard legal fund (BVI, SEC-registered money fund, or note).</text>
+  </g>
+
+  <!-- STEP 2 -->
+  <g transform="translate(24, 208)" filter="url(#shadow)">
+    <rect width="912" height="114" rx="8" fill="url(#step-card)" stroke="#06b6d4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="114" rx="3" fill="#06b6d4"/>
+    <text class="font-mono step-num" x="18" y="25" fill="#22d3ee">STEP 2</text>
+    <text class="font-sans step-title" x="80" y="25">USDC SUBSCRIPTION VIA ASYNC VAULT (ERC-7540)</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#155e75" stroke-width="1"/>
+    
+    <text class="font-sans step-desc" x="18" y="58">• Investor deposits USDC into subscription contract; request queued asynchronously via ERC-7540.</text>
+    <text class="font-sans step-desc" x="18" y="78">• Fund purchases short-dated US Treasury bills or overnight bank repo in TradFi markets.</text>
+    <text class="font-sans step-desc" x="18" y="98">• Instant secondary market swaps available for retail tokens (e.g. Ondo USDY).</text>
+  </g>
+
+  <!-- STEP 3 -->
+  <g transform="translate(24, 334)" filter="url(#shadow)">
+    <rect width="912" height="114" rx="8" fill="url(#step-card)" stroke="#10b981" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="114" rx="3" fill="#10b981"/>
+    <text class="font-mono step-num" x="18" y="25" fill="#34d399">STEP 3</text>
+    <text class="font-sans step-title" x="80" y="25">NAV STRIKING &amp; ORACLE PUBLICATION</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#065f46" stroke-width="1"/>
+    
+    <text class="font-sans step-desc" x="18" y="58">• Fund administrator computes official Net Asset Value (NAV) based on underlying yields.</text>
+    <text class="font-sans step-desc" x="18" y="78">• Official NAV price is fed directly onto the blockchain via Chainlink NAV oracles.</text>
+    <text class="font-sans step-desc" x="18" y="98">• Lenders rely on this feed; a mispriced NAV acts as an institutional oracle exploit.</text>
+  </g>
+
+  <!-- STEP 4 -->
+  <g transform="translate(24, 460)" filter="url(#shadow)">
+    <rect width="912" height="126" rx="8" fill="url(#step-card)" stroke="#eab308" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="126" rx="3" fill="#eab308"/>
+    <text class="font-mono step-num" x="18" y="25" fill="#facc15">STEP 4</text>
+    <text class="font-sans step-title" x="80" y="25">TRANSFER AGENT MINTS TOKENS TO WALLET</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#854d0e" stroke-width="1"/>
+    
+    <text class="font-sans step-desc" x="18" y="58">• Transfer agent mints BUIDL / BENJI tokens to investor wallet at struck NAV price ($1.00 base).</text>
+    
+    <rect x="18" y="68" width="876" height="48" rx="4" fill="url(#legal-tag)" stroke="#f59e0b" stroke-width="1"/>
+    <text class="font-mono tag-title" x="26" y="88" fill="#fbbf24">📜 OFFICIAL SHAREHOLDER REGISTER:</text>
+    <text class="font-sans tag-desc" x="26" y="106">For funds like BENJI, the blockchain is the legally binding shareholder register, not merely a receipt.</text>
+  </g>
+
+  <!-- STEP 5 -->
+  <g transform="translate(24, 598)" filter="url(#shadow)">
+    <rect width="912" height="126" rx="8" fill="url(#step-card)" stroke="#8b5cf6" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="126" rx="3" fill="#8b5cf6"/>
+    <text class="font-mono step-num" x="18" y="25" fill="#c084fc">STEP 5</text>
+    <text class="font-sans step-title" x="80" y="25">COLLATERAL MOBILITY &amp; DEFI PARTICIPATION</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#4c1d95" stroke-width="1"/>
+    
+    <text class="font-sans step-desc" x="18" y="58">• Shares deposited as collateral into institutional lending markets (Aave Horizon, Morpho on Base).</text>
+    <text class="font-sans step-desc" x="18" y="78">• Backs stablecoin reserves (e.g. Ethena USDtb $470M backed by BUIDL).</text>
+    
+    <rect x="18" y="86" width="876" height="30" rx="4" fill="#3b111e" stroke="#f43f5e" stroke-width="1"/>
+    <text class="font-mono" x="26" y="106" font-size="14px" font-weight="700" fill="#f43f5e">🛑 FREEZE POWER:</text>
+    <text class="font-sans" x="175" y="106" font-size="14px" fill="#fda4af">Transfer agent retains keys to freeze or seize tokens for compliance.</text>
+  </g>
+
+  <!-- STEP 6 -->
+  <g transform="translate(24, 736)" filter="url(#shadow)">
+    <rect width="912" height="114" rx="8" fill="url(#step-card)" stroke="#f43f5e" stroke-width="1.2"/>
+    <rect x="0" y="0" width="6" height="114" rx="3" fill="#f43f5e"/>
+    <text class="font-mono step-num" x="18" y="25" fill="#fb7185">STEP 6</text>
+    <text class="font-sans step-title" x="80" y="25">REDEMPTION &amp; OFF-CHAIN SETTLEMENT</text>
+    <line x1="18" y1="36" x2="894" y2="36" stroke="#881337" stroke-width="1"/>
+    
+    <text class="font-sans step-desc" x="18" y="58">• Investor submits burn request → fund liquidates T-bills or accesses instant bank buffer.</text>
+    <text class="font-sans step-desc" x="18" y="78">• Tokens burned on-chain; USDC or fiat wire returned to investor's account.</text>
+    <text class="font-sans step-desc" x="18" y="98">• Weekend redemptions wait politely for Monday banking hours via ERC-7540 queues.</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(24, 896)">
+    <text class="font-mono" x="0" y="14" font-size="14px" fill="#64748b">As of 9 Oct 2026 · sources in chapter</text>
+  </g>
+
+</svg>
