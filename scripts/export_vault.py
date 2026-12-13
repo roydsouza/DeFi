@@ -23,7 +23,8 @@ REPO = Path(__file__).resolve().parent.parent
 CONTENT = REPO / "content"
 PUBLIC_ABOUT = REPO / "site" / "About.md"
 
-EXCLUDE_NAMES = {".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store", "__pycache__",
+EXCLUDE_NAMES = {"Update Log.md",  # the nightly Sibyl-written log is private working notes (2026-12-12)
+                 ".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store", "__pycache__",
                  # Working files: the drop folder, and the vault's build tools.
                  "Incoming", "Inbox.md", "About This Vault.md", "README.md", "Tools"}
 EXCLUDED_PAGES = ("Inbox", "Incoming", "About This Vault", "README")
@@ -101,6 +102,7 @@ def unlink_missing(text: str, names: set[str]) -> str:
 def transform(text: str) -> str:
     # Directory breadcrumb (vault navigation only).
     text = re.sub(r"^📚 \[Directory ↗\]\(obsidian://[^)]*\) › [^\n]*\n\n?", "", text, flags=re.M)
+    text = re.sub(r"^📝 \[\[Update Log\|What's new\]\][^\n]*\n?\n?", "", text, flags=re.M)
     # Links into published vaults -> their public pages.
     text = re.sub(r"\[([^\]]+)\]\(obsidian://open\?([^)]*)\)", published_link, text)
     # Other obsidian:// links -> their label.
